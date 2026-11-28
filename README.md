@@ -2,6 +2,8 @@
 
 ## Certifications
 
+Web URL -- [interview-preparation](https://anshul24mehta.github.io/interview-preparation/)
+
 Navigation to certification notes and resources in this repo:
 
 - [AI-102: Microsoft Azure AI Solutions Exam Practice Questions Part A](AI-103.md)
