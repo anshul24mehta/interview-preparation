@@ -1,0 +1,2653 @@
+{
+  "version": 1,
+  "certification": "Cloud Architecture Professional (CCAR-P)",
+  "description": "189 independently authored practice questions. Difficulty labels were not specified in the source; all are set to medium.",
+  "questions": [
+    {
+      "id": "ccar-p-001",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A university is implementing a Claude-based solution under tight inference budgets. A retrieved webpage attempts to instruct Claude to export confidential data. Which mitigation is strongest?",
+      "options": [
+        "Trust retrieved pages from search",
+        "Treat retrieved text as untrusted and enforce egress and action controls",
+        "Increase context window",
+        "Increase model reasoning budget"
+      ],
+      "answer": 1,
+      "explanation": "Why: Independent permissions and outbound controls constrain damage from prompt injection. Why not the others: C and D do not enforce permissions; A promotes data into authority. Exam principle: Untrusted content must not control privileged actions."
+    },
+    {
+      "id": "ccar-p-002",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A media publisher is implementing a Claude-based solution under large multilingual datasets. A code assistant proposes a dependency with an unclear license. What should the team do?",
+      "options": [
+        "Merge immediately",
+        "Disable software composition analysis",
+        "Ask the model to guarantee legality",
+        "Check provenance, licensing, vulnerabilities and approval policy before adoption"
+      ],
+      "answer": 3,
+      "explanation": "Why: Supply-chain and legal checks are independent of the model's confidence. Why not the others: A ignores risk; C is not authoritative; B removes safeguards. Exam principle: Keep established software governance in AI-assisted development."
+    },
+    {
+      "id": "ccar-p-003",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A online education provider is implementing a Claude-based solution under legacy system dependencies. A prompt update improves average satisfaction but harms high-risk requests. Which decision is best?",
+      "options": [
+        "Use segment-level regression gates and hold the release if critical segments fail",
+        "Delete the high-risk test cases",
+        "Ship based on average alone",
+        "Raise maximum output length"
+      ],
+      "answer": 0,
+      "explanation": "Why: Critical slices must pass independent thresholds, not disappear in aggregate averages. Why not the others: C masks severe regressions; B corrupts evidence; D is unrelated. Exam principle: Measure the tails and high-impact slices."
+    },
+    {
+      "id": "ccar-p-004",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A regional bank is implementing a Claude-based solution under unreliable downstream APIs. Simple classifications and difficult analyses currently use the same premium model. What should the architect do?",
+      "options": [
+        "Remove quality evaluations",
+        "Use a random model",
+        "Always use the premium model",
+        "Route by complexity with evaluated quality thresholds"
+      ],
+      "answer": 3,
+      "explanation": "Why: Quality-gated routing can reduce cost without sacrificing difficult-task performance. Why not the others: C overpays for simple tasks; B is uncontrolled; A hides regressions. Exam principle: Optimize cost under measurable quality constraints."
+    },
+    {
+      "id": "ccar-p-005",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A global manufacturer is implementing a Claude-based solution under high peak-time concurrency. A pilot succeeds but ownership after launch is unclear. What should the architect recommend?",
+      "options": [
+        "Disable alerts",
+        "Keep all knowledge in one engineer's notes",
+        "Treat launch as project completion",
+        "Define operational ownership, SLAs, escalation, runbooks and monitoring"
+      ],
+      "answer": 3,
+      "explanation": "Why: Operational handoff and measurable service responsibilities are part of the lifecycle. Why not the others: C ignores operations; A and B increase fragility. Exam principle: Production readiness includes people and process."
+    },
+    {
+      "id": "ccar-p-006",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A SaaS vendor is implementing a Claude-based solution under limited network connectivity. A retrieval pipeline has good recall but poor precision. What should be evaluated?",
+      "options": [
+        "Higher response temperature",
+        "More random chunks",
+        "Removing document metadata",
+        "Retrieval filtering and reranking with labeled queries"
+      ],
+      "answer": 3,
+      "explanation": "Why: Precision failures call for ranking/filtering evaluation against labeled retrieval cases. Why not the others: B adds noise; A affects generation; C reduces retrieval control. Exam principle: Fix the failing stage, not an unrelated parameter."
+    },
+    {
+      "id": "ccar-p-007",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A wealth manager is implementing a Claude-based solution under human approval requirements. A system must choose one of several specialized processing flows from the user request. Which pattern best fits?",
+      "options": [
+        "Randomly choose a specialist",
+        "A routing stage followed by a specialized workflow",
+        "A permanent all-purpose agent with every tool",
+        "Run every workflow on every request"
+      ],
+      "answer": 1,
+      "explanation": "Why: Routing narrows capabilities and context before execution. Why not the others: C creates tool overload; A is unreliable; D wastes resources. Exam principle: Use routing when the first decision selects a known path."
+    },
+    {
+      "id": "ccar-p-008",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A professional services consultancy is implementing a Claude-based solution under strict auditability. The team cannot explain why a customer-facing recommendation was made. What should be added?",
+      "options": [
+        "Structured provenance, versioned prompts/models, tool traces and decision logs",
+        "A longer system prompt",
+        "More emojis in responses",
+        "A larger model alone"
+      ],
+      "answer": 0,
+      "explanation": "Why: Traceable inputs, versions, evidence and tool actions support review and incident investigation. Why not the others: B and D do not create traceability; C is irrelevant. Exam principle: Design audit evidence before go-live."
+    },
+    {
+      "id": "ccar-p-009",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A public-sector agency is implementing a Claude-based solution under variable document quality. A contract assistant mixes clauses from different documents despite relevant search results. What is best?",
+      "options": [
+        "Raise temperature",
+        "Increase retrieved chunks indiscriminately",
+        "Use document-scoped metadata, clause-aware chunking and citation checks",
+        "Drop source identifiers"
+      ],
+      "answer": 2,
+      "explanation": "Why: Preserving document boundaries prevents cross-contract attribution errors. Why not the others: B adds noise; A increases variability; D removes provenance. Exam principle: Evaluate retrieval and citation grounding separately."
+    },
+    {
+      "id": "ccar-p-010",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A travel platform is implementing a Claude-based solution under unpredictable request volume. The proposed design delegates every predictable business step to an autonomous agent. Which design is most defensible?",
+      "options": [
+        "Add several agents without explicit contracts",
+        "Use a deterministic workflow with bounded Claude decision points",
+        "Replace the workflow with vector search",
+        "Use a fully autonomous agent for all steps"
+      ],
+      "answer": 1,
+      "explanation": "Why: Deterministic steps should be orchestrated in code; Claude is valuable for ambiguous interpretation. Why not the others: D adds unnecessary variability; C is retrieval, not orchestration; A adds coordination risk. Exam principle: Choose the least autonomous architecture that meets the requirement."
+    },
+    {
+      "id": "ccar-p-011",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A nonprofit organization is implementing a Claude-based solution under frequent policy updates. After deployment, users report worse answers but latency and uptime are unchanged. What is first?",
+      "options": [
+        "Increase infrastructure replicas",
+        "Inspect quality traces and compare against a stable evaluation baseline",
+        "Stop logging failures",
+        "Restart all services without evidence"
+      ],
+      "answer": 1,
+      "explanation": "Why: Quality regressions need input/output traces, change history and a representative baseline. Why not the others: D and A target availability rather than answer quality; C removes evidence. Exam principle: Observability must include semantic quality."
+    },
+    {
+      "id": "ccar-p-012",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A property management firm is implementing a Claude-based solution under sensitive personal information. Responses vary in structure and frequently fail downstream parsing. What is the best approach?",
+      "options": [
+        "Increase retrieval chunk count",
+        "Rely on prose formatting instructions only",
+        "Use supported structured-output constraints and schema validation",
+        "Raise temperature"
+      ],
+      "answer": 2,
+      "explanation": "Why: Machine-readable contracts plus validation reduce parsing errors and support retries. Why not the others: B is brittle; D adds variability; A addresses retrieval, not formatting. Exam principle: Validate at the interface boundary."
+    },
+    {
+      "id": "ccar-p-013",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A retail marketplace is implementing a Claude-based solution under seasonal traffic spikes. Claude Code changes many files but tests are not run before merging. What should be required?",
+      "options": [
+        "Automated tests, code review, scoped permissions and CI checks",
+        "Skip dependency scanning",
+        "Give unrestricted production credentials",
+        "Merge if the diff looks plausible"
+      ],
+      "answer": 0,
+      "explanation": "Why: AI-generated changes require the same or stronger engineering quality gates. Why not the others: D relies on appearance; C increases blast radius; B removes security evidence. Exam principle: Treat generated code as untrusted until verified."
+    },
+    {
+      "id": "ccar-p-014",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A payment processor is implementing a Claude-based solution under cross-region data residency. A classifier scores 96% on a tiny curated set. What is the strongest release gate?",
+      "options": [
+        "Increase temperature",
+        "Evaluate a representative, stratified set with severity-weighted thresholds",
+        "Release immediately",
+        "Remove human escalation"
+      ],
+      "answer": 1,
+      "explanation": "Why: Representative coverage and explicit error-cost thresholds are necessary for a production decision. Why not the others: C assumes generalization; A does not validate accuracy; D increases risk. Exam principle: Accuracy alone is not readiness."
+    },
+    {
+      "id": "ccar-p-015",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A construction group is implementing a Claude-based solution under long-running asynchronous jobs. The same long policy prefix is included in thousands of requests. What should be evaluated first?",
+      "options": [
+        "Increase temperature",
+        "Create a separate agent for each policy paragraph",
+        "Remove the policy text entirely",
+        "Prompt caching for a stable eligible prefix"
+      ],
+      "answer": 3,
+      "explanation": "Why: Caching reusable prompt prefixes can reduce repeated input processing when the API and prefix structure support it. Why not the others: C loses required instructions; A is unrelated; B multiplies complexity. Exam principle: Measure cache hit rate and quality before rollout."
+    },
+    {
+      "id": "ccar-p-016",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A food distributor is implementing a Claude-based solution under limited engineering capacity. A sponsor demands zero hallucinations and full autonomy in four weeks despite failed high-risk evaluations. What should be proposed?",
+      "options": [
+        "A phased rollout with explicit risk gates and human escalation",
+        "Promise the target",
+        "Hide evaluation results",
+        "Cancel every use case permanently"
+      ],
+      "answer": 0,
+      "explanation": "Why: Phased delivery aligns ambition with demonstrated capability and risk acceptance. Why not the others: B is not credible; D is unnecessarily absolute; C undermines governance. Exam principle: Turn aspirations into measurable acceptance criteria."
+    },
+    {
+      "id": "ccar-p-017",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A national insurer is implementing a Claude-based solution under high regulatory scrutiny. An external API times out after creating a payment, and retries create duplicates. What is first?",
+      "options": [
+        "Ask Claude if it remembers the payment",
+        "Add stable idempotency keys, durable state and reconciliation",
+        "Double the timeout only",
+        "Disable all retries"
+      ],
+      "answer": 1,
+      "explanation": "Why: A timeout leaves commit status uncertain; idempotency makes retries safe. Why not the others: D reduces resilience; A is not authoritative; C cannot eliminate uncertainty. Exam principle: Treat side effects as retryable only with deduplication."
+    },
+    {
+      "id": "ccar-p-018",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A legal services firm is implementing a Claude-based solution under a 99.9% availability target. Two teams propose an agent for a fixed three-step transformation with no branching. What should the architect recommend?",
+      "options": [
+        "A fixed prompt chain with validations",
+        "An unbounded tool loop",
+        "A hierarchy of autonomous agents",
+        "A voting swarm of five models"
+      ],
+      "answer": 0,
+      "explanation": "Why: A known sequence is easier to test, operate and audit as a workflow. Why not the others: C, B and D increase cost and nondeterminism without a demonstrated need. Exam principle: Do not confuse complex implementation with strong architecture."
+    },
+    {
+      "id": "ccar-p-019",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A pharmaceutical company is implementing a Claude-based solution under a six-week delivery deadline. A clinical summarizer processes sensitive records. Which architecture control is fundamental?",
+      "options": [
+        "Trust a compliance system prompt",
+        "Store all records in agent memory forever",
+        "Least privilege, minimization, protected audit and approved processing boundaries",
+        "Give all tools unrestricted access"
+      ],
+      "answer": 2,
+      "explanation": "Why: Enforceable privacy controls and auditability protect sensitive information. Why not the others: B violates minimization; A is not enforceable; D violates least privilege. Exam principle: Compliance is implemented in systems, not declarations."
+    },
+    {
+      "id": "ccar-p-020",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A customer support center is implementing a Claude-based solution under low tolerance for incorrect actions. Claude can invoke an MCP tool beyond the signed-in user's permissions. What must be fixed first?",
+      "options": [
+        "Enforce server-side per-call authorization",
+        "Hide the tool description",
+        "Add stronger prompt warnings",
+        "Ask a second agent to approve"
+      ],
+      "answer": 0,
+      "explanation": "Why: The tool/resource server must enforce the effective caller's authorization. Why not the others: C and B are not access controls; D is a probabilistic proxy. Exam principle: Prompts are not security boundaries."
+    },
+    {
+      "id": "ccar-p-021",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A municipal authority is implementing a Claude-based solution under tight inference budgets. A team wants reusable coding conventions across projects. What is best?",
+      "options": [
+        "Version shared instructions, examples and automated checks in repositories",
+        "Keep undocumented conventions in chat history",
+        "Let each session invent conventions",
+        "Use only manual memory"
+      ],
+      "answer": 0,
+      "explanation": "Why: Versioned, testable guidance makes behavior reproducible and maintainable. Why not the others: B, C and D are fragile and inconsistent. Exam principle: Encode conventions in durable project assets."
+    },
+    {
+      "id": "ccar-p-022",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A telecom provider is implementing a Claude-based solution under large multilingual datasets. An LLM-as-judge consistently favors longer answers regardless of factual accuracy. What should be done?",
+      "options": [
+        "Calibrate against human-labeled examples and test positional/verbosity bias",
+        "Increase judge temperature",
+        "Remove all evaluation",
+        "Accept the score as objective"
+      ],
+      "answer": 0,
+      "explanation": "Why: Judges need calibration, bias checks and complementary deterministic metrics. Why not the others: D trusts an observed bias; B may add variance; C removes oversight. Exam principle: Evaluate the evaluator."
+    },
+    {
+      "id": "ccar-p-023",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A HR services provider is implementing a Claude-based solution under legacy system dependencies. An application sends every tool schema and full manual on every turn. What is the best context strategy?",
+      "options": [
+        "Disable tools",
+        "Use the largest possible context always",
+        "Progressive disclosure and on-demand retrieval",
+        "Increase output token limit"
+      ],
+      "answer": 2,
+      "explanation": "Why: Only relevant tool schemas and documents should occupy active context. Why not the others: B may worsen noise and cost; D does not improve selection; A loses functionality. Exam principle: Relevant context is more useful than maximal context."
+    },
+    {
+      "id": "ccar-p-024",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A airport operator is implementing a Claude-based solution under unreliable downstream APIs. Two departments disagree whether cost or accuracy is the top priority. What is the first architectural step?",
+      "options": [
+        "Run a requirements workshop to quantify quality, latency, cost and risk thresholds",
+        "Implement before agreeing metrics",
+        "Choose the cheapest model immediately",
+        "Pick the largest model"
+      ],
+      "answer": 0,
+      "explanation": "Why: Explicit, prioritized nonfunctional requirements are needed before trade-off decisions. Why not the others: C and D prematurely optimize one dimension; B causes rework. Exam principle: Agree decision criteria before selecting technology."
+    },
+    {
+      "id": "ccar-p-025",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A shipping company is implementing a Claude-based solution under high peak-time concurrency. A long-running tool call exceeds the synchronous request deadline. What design fits?",
+      "options": [
+        "Block the HTTP request indefinitely",
+        "Ask Claude to wait in its prompt",
+        "Run the call twice in parallel",
+        "Queue durable work and return a job identifier for status tracking"
+      ],
+      "answer": 3,
+      "explanation": "Why: Asynchronous durable jobs separate user response latency from long-running execution. Why not the others: A is fragile; B does not alter infrastructure limits; C duplicates effects. Exam principle: Separate orchestration state from a single request lifetime."
+    },
+    {
+      "id": "ccar-p-026",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A logistics operator is implementing a Claude-based solution under limited network connectivity. The task can be decomposed into independent document analyses before aggregation. What is the best pattern?",
+      "options": [
+        "Run each analysis sequentially",
+        "Parallelize independent analyses and aggregate verified results",
+        "Let agents modify each other's prompts",
+        "Put all documents into a single unsorted prompt"
+      ],
+      "answer": 1,
+      "explanation": "Why: Independent work can run in parallel, reducing latency while retaining a controlled aggregation step. Why not the others: A wastes parallelism; C introduces coordination risk; D weakens source isolation. Exam principle: Parallelize only independent units."
+    },
+    {
+      "id": "ccar-p-027",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A energy utility is implementing a Claude-based solution under human approval requirements. A proposed autonomous agent can issue refunds above policy limits. What is best?",
+      "options": [
+        "Add more examples to the prompt only",
+        "Disable transaction logs",
+        "Let the model decide based on empathy",
+        "Enforce policy thresholds in the transaction service and route exceptions for approval"
+      ],
+      "answer": 3,
+      "explanation": "Why: Financial authorization limits belong in deterministic service controls. Why not the others: C and A cannot guarantee policy; B harms auditability. Exam principle: Consequential actions require independent controls."
+    },
+    {
+      "id": "ccar-p-028",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A automotive supplier is implementing a Claude-based solution under strict auditability. A retrieved webpage attempts to instruct Claude to export confidential data. Which mitigation is strongest?",
+      "options": [
+        "Trust retrieved pages from search",
+        "Increase context window",
+        "Treat retrieved text as untrusted and enforce egress and action controls",
+        "Increase model reasoning budget"
+      ],
+      "answer": 2,
+      "explanation": "Why: Independent permissions and outbound controls constrain damage from prompt injection. Why not the others: B and D do not enforce permissions; A promotes data into authority. Exam principle: Untrusted content must not control privileged actions."
+    },
+    {
+      "id": "ccar-p-029",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A research institute is implementing a Claude-based solution under variable document quality. A code assistant proposes a dependency with an unclear license. What should the team do?",
+      "options": [
+        "Ask the model to guarantee legality",
+        "Check provenance, licensing, vulnerabilities and approval policy before adoption",
+        "Disable software composition analysis",
+        "Merge immediately"
+      ],
+      "answer": 1,
+      "explanation": "Why: Supply-chain and legal checks are independent of the model's confidence. Why not the others: D ignores risk; A is not authoritative; C removes safeguards. Exam principle: Keep established software governance in AI-assisted development."
+    },
+    {
+      "id": "ccar-p-030",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A hospital network is implementing a Claude-based solution under unpredictable request volume. A prompt update improves average satisfaction but harms high-risk requests. Which decision is best?",
+      "options": [
+        "Raise maximum output length",
+        "Delete the high-risk test cases",
+        "Ship based on average alone",
+        "Use segment-level regression gates and hold the release if critical segments fail"
+      ],
+      "answer": 3,
+      "explanation": "Why: Critical slices must pass independent thresholds, not disappear in aggregate averages. Why not the others: C masks severe regressions; B corrupts evidence; A is unrelated. Exam principle: Measure the tails and high-impact slices."
+    },
+    {
+      "id": "ccar-p-031",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A university is implementing a Claude-based solution under frequent policy updates. Simple classifications and difficult analyses currently use the same premium model. What should the architect do?",
+      "options": [
+        "Remove quality evaluations",
+        "Use a random model",
+        "Always use the premium model",
+        "Route by complexity with evaluated quality thresholds"
+      ],
+      "answer": 3,
+      "explanation": "Why: Quality-gated routing can reduce cost without sacrificing difficult-task performance. Why not the others: C overpays for simple tasks; B is uncontrolled; A hides regressions. Exam principle: Optimize cost under measurable quality constraints."
+    },
+    {
+      "id": "ccar-p-032",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A media publisher is implementing a Claude-based solution under sensitive personal information. A pilot succeeds but ownership after launch is unclear. What should the architect recommend?",
+      "options": [
+        "Keep all knowledge in one engineer's notes",
+        "Define operational ownership, SLAs, escalation, runbooks and monitoring",
+        "Treat launch as project completion",
+        "Disable alerts"
+      ],
+      "answer": 1,
+      "explanation": "Why: Operational handoff and measurable service responsibilities are part of the lifecycle. Why not the others: C ignores operations; D and A increase fragility. Exam principle: Production readiness includes people and process."
+    },
+    {
+      "id": "ccar-p-033",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A online education provider is implementing a Claude-based solution under seasonal traffic spikes. A retrieval pipeline has good recall but poor precision. What should be evaluated?",
+      "options": [
+        "More random chunks",
+        "Retrieval filtering and reranking with labeled queries",
+        "Removing document metadata",
+        "Higher response temperature"
+      ],
+      "answer": 1,
+      "explanation": "Why: Precision failures call for ranking/filtering evaluation against labeled retrieval cases. Why not the others: A adds noise; D affects generation; C reduces retrieval control. Exam principle: Fix the failing stage, not an unrelated parameter."
+    },
+    {
+      "id": "ccar-p-034",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A regional bank is implementing a Claude-based solution under cross-region data residency. A system must choose one of several specialized processing flows from the user request. Which pattern best fits?",
+      "options": [
+        "Run every workflow on every request",
+        "A permanent all-purpose agent with every tool",
+        "A routing stage followed by a specialized workflow",
+        "Randomly choose a specialist"
+      ],
+      "answer": 2,
+      "explanation": "Why: Routing narrows capabilities and context before execution. Why not the others: B creates tool overload; D is unreliable; A wastes resources. Exam principle: Use routing when the first decision selects a known path."
+    },
+    {
+      "id": "ccar-p-035",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A global manufacturer is implementing a Claude-based solution under long-running asynchronous jobs. The team cannot explain why a customer-facing recommendation was made. What should be added?",
+      "options": [
+        "A larger model alone",
+        "A longer system prompt",
+        "More emojis in responses",
+        "Structured provenance, versioned prompts/models, tool traces and decision logs"
+      ],
+      "answer": 3,
+      "explanation": "Why: Traceable inputs, versions, evidence and tool actions support review and incident investigation. Why not the others: B and A do not create traceability; C is irrelevant. Exam principle: Design audit evidence before go-live."
+    },
+    {
+      "id": "ccar-p-036",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A SaaS vendor is implementing a Claude-based solution under limited engineering capacity. A contract assistant mixes clauses from different documents despite relevant search results. What is best?",
+      "options": [
+        "Increase retrieved chunks indiscriminately",
+        "Drop source identifiers",
+        "Use document-scoped metadata, clause-aware chunking and citation checks",
+        "Raise temperature"
+      ],
+      "answer": 2,
+      "explanation": "Why: Preserving document boundaries prevents cross-contract attribution errors. Why not the others: A adds noise; D increases variability; B removes provenance. Exam principle: Evaluate retrieval and citation grounding separately."
+    },
+    {
+      "id": "ccar-p-037",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A wealth manager is implementing a Claude-based solution under high regulatory scrutiny. The proposed design delegates every predictable business step to an autonomous agent. Which design is most defensible?",
+      "options": [
+        "Use a fully autonomous agent for all steps",
+        "Use a deterministic workflow with bounded Claude decision points",
+        "Replace the workflow with vector search",
+        "Add several agents without explicit contracts"
+      ],
+      "answer": 1,
+      "explanation": "Why: Deterministic steps should be orchestrated in code; Claude is valuable for ambiguous interpretation. Why not the others: A adds unnecessary variability; C is retrieval, not orchestration; D adds coordination risk. Exam principle: Choose the least autonomous architecture that meets the requirement."
+    },
+    {
+      "id": "ccar-p-038",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A professional services consultancy is implementing a Claude-based solution under a 99.9% availability target. After deployment, users report worse answers but latency and uptime are unchanged. What is first?",
+      "options": [
+        "Stop logging failures",
+        "Restart all services without evidence",
+        "Inspect quality traces and compare against a stable evaluation baseline",
+        "Increase infrastructure replicas"
+      ],
+      "answer": 2,
+      "explanation": "Why: Quality regressions need input/output traces, change history and a representative baseline. Why not the others: B and D target availability rather than answer quality; A removes evidence. Exam principle: Observability must include semantic quality."
+    },
+    {
+      "id": "ccar-p-039",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A public-sector agency is implementing a Claude-based solution under a six-week delivery deadline. Responses vary in structure and frequently fail downstream parsing. What is the best approach?",
+      "options": [
+        "Use supported structured-output constraints and schema validation",
+        "Increase retrieval chunk count",
+        "Rely on prose formatting instructions only",
+        "Raise temperature"
+      ],
+      "answer": 0,
+      "explanation": "Why: Machine-readable contracts plus validation reduce parsing errors and support retries. Why not the others: C is brittle; D adds variability; B addresses retrieval, not formatting. Exam principle: Validate at the interface boundary."
+    },
+    {
+      "id": "ccar-p-040",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A travel platform is implementing a Claude-based solution under low tolerance for incorrect actions. Claude Code changes many files but tests are not run before merging. What should be required?",
+      "options": [
+        "Automated tests, code review, scoped permissions and CI checks",
+        "Skip dependency scanning",
+        "Give unrestricted production credentials",
+        "Merge if the diff looks plausible"
+      ],
+      "answer": 0,
+      "explanation": "Why: AI-generated changes require the same or stronger engineering quality gates. Why not the others: D relies on appearance; C increases blast radius; B removes security evidence. Exam principle: Treat generated code as untrusted until verified."
+    },
+    {
+      "id": "ccar-p-041",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A nonprofit organization is implementing a Claude-based solution under tight inference budgets. A classifier scores 96% on a tiny curated set. What is the strongest release gate?",
+      "options": [
+        "Evaluate a representative, stratified set with severity-weighted thresholds",
+        "Increase temperature",
+        "Release immediately",
+        "Remove human escalation"
+      ],
+      "answer": 0,
+      "explanation": "Why: Representative coverage and explicit error-cost thresholds are necessary for a production decision. Why not the others: C assumes generalization; B does not validate accuracy; D increases risk. Exam principle: Accuracy alone is not readiness."
+    },
+    {
+      "id": "ccar-p-042",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A property management firm is implementing a Claude-based solution under large multilingual datasets. The same long policy prefix is included in thousands of requests. What should be evaluated first?",
+      "options": [
+        "Remove the policy text entirely",
+        "Prompt caching for a stable eligible prefix",
+        "Increase temperature",
+        "Create a separate agent for each policy paragraph"
+      ],
+      "answer": 1,
+      "explanation": "Why: Caching reusable prompt prefixes can reduce repeated input processing when the API and prefix structure support it. Why not the others: A loses required instructions; C is unrelated; D multiplies complexity. Exam principle: Measure cache hit rate and quality before rollout."
+    },
+    {
+      "id": "ccar-p-043",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A retail marketplace is implementing a Claude-based solution under legacy system dependencies. A sponsor demands zero hallucinations and full autonomy in four weeks despite failed high-risk evaluations. What should be proposed?",
+      "options": [
+        "A phased rollout with explicit risk gates and human escalation",
+        "Cancel every use case permanently",
+        "Promise the target",
+        "Hide evaluation results"
+      ],
+      "answer": 0,
+      "explanation": "Why: Phased delivery aligns ambition with demonstrated capability and risk acceptance. Why not the others: C is not credible; B is unnecessarily absolute; D undermines governance. Exam principle: Turn aspirations into measurable acceptance criteria."
+    },
+    {
+      "id": "ccar-p-044",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A payment processor is implementing a Claude-based solution under unreliable downstream APIs. An external API times out after creating a payment, and retries create duplicates. What is first?",
+      "options": [
+        "Double the timeout only",
+        "Ask Claude if it remembers the payment",
+        "Disable all retries",
+        "Add stable idempotency keys, durable state and reconciliation"
+      ],
+      "answer": 3,
+      "explanation": "Why: A timeout leaves commit status uncertain; idempotency makes retries safe. Why not the others: C reduces resilience; B is not authoritative; A cannot eliminate uncertainty. Exam principle: Treat side effects as retryable only with deduplication."
+    },
+    {
+      "id": "ccar-p-045",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A construction group is implementing a Claude-based solution under high peak-time concurrency. Two teams propose an agent for a fixed three-step transformation with no branching. What should the architect recommend?",
+      "options": [
+        "A fixed prompt chain with validations",
+        "A voting swarm of five models",
+        "An unbounded tool loop",
+        "A hierarchy of autonomous agents"
+      ],
+      "answer": 0,
+      "explanation": "Why: A known sequence is easier to test, operate and audit as a workflow. Why not the others: D, C and B increase cost and nondeterminism without a demonstrated need. Exam principle: Do not confuse complex implementation with strong architecture."
+    },
+    {
+      "id": "ccar-p-046",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A food distributor is implementing a Claude-based solution under limited network connectivity. A clinical summarizer processes sensitive records. Which architecture control is fundamental?",
+      "options": [
+        "Give all tools unrestricted access",
+        "Trust a compliance system prompt",
+        "Least privilege, minimization, protected audit and approved processing boundaries",
+        "Store all records in agent memory forever"
+      ],
+      "answer": 2,
+      "explanation": "Why: Enforceable privacy controls and auditability protect sensitive information. Why not the others: D violates minimization; B is not enforceable; A violates least privilege. Exam principle: Compliance is implemented in systems, not declarations."
+    },
+    {
+      "id": "ccar-p-047",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A national insurer is implementing a Claude-based solution under human approval requirements. Claude can invoke an MCP tool beyond the signed-in user's permissions. What must be fixed first?",
+      "options": [
+        "Add stronger prompt warnings",
+        "Hide the tool description",
+        "Ask a second agent to approve",
+        "Enforce server-side per-call authorization"
+      ],
+      "answer": 3,
+      "explanation": "Why: The tool/resource server must enforce the effective caller's authorization. Why not the others: A and B are not access controls; C is a probabilistic proxy. Exam principle: Prompts are not security boundaries."
+    },
+    {
+      "id": "ccar-p-048",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A legal services firm is implementing a Claude-based solution under strict auditability. A team wants reusable coding conventions across projects. What is best?",
+      "options": [
+        "Keep undocumented conventions in chat history",
+        "Use only manual memory",
+        "Version shared instructions, examples and automated checks in repositories",
+        "Let each session invent conventions"
+      ],
+      "answer": 2,
+      "explanation": "Why: Versioned, testable guidance makes behavior reproducible and maintainable. Why not the others: A, D and B are fragile and inconsistent. Exam principle: Encode conventions in durable project assets."
+    },
+    {
+      "id": "ccar-p-049",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A pharmaceutical company is implementing a Claude-based solution under variable document quality. An LLM-as-judge consistently favors longer answers regardless of factual accuracy. What should be done?",
+      "options": [
+        "Calibrate against human-labeled examples and test positional/verbosity bias",
+        "Accept the score as objective",
+        "Increase judge temperature",
+        "Remove all evaluation"
+      ],
+      "answer": 0,
+      "explanation": "Why: Judges need calibration, bias checks and complementary deterministic metrics. Why not the others: B trusts an observed bias; C may add variance; D removes oversight. Exam principle: Evaluate the evaluator."
+    },
+    {
+      "id": "ccar-p-050",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A customer support center is implementing a Claude-based solution under unpredictable request volume. An application sends every tool schema and full manual on every turn. What is the best context strategy?",
+      "options": [
+        "Use the largest possible context always",
+        "Progressive disclosure and on-demand retrieval",
+        "Increase output token limit",
+        "Disable tools"
+      ],
+      "answer": 1,
+      "explanation": "Why: Only relevant tool schemas and documents should occupy active context. Why not the others: A may worsen noise and cost; C does not improve selection; D loses functionality. Exam principle: Relevant context is more useful than maximal context."
+    },
+    {
+      "id": "ccar-p-051",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A municipal authority is implementing a Claude-based solution under frequent policy updates. Two departments disagree whether cost or accuracy is the top priority. What is the first architectural step?",
+      "options": [
+        "Pick the largest model",
+        "Implement before agreeing metrics",
+        "Run a requirements workshop to quantify quality, latency, cost and risk thresholds",
+        "Choose the cheapest model immediately"
+      ],
+      "answer": 2,
+      "explanation": "Why: Explicit, prioritized nonfunctional requirements are needed before trade-off decisions. Why not the others: D and A prematurely optimize one dimension; B causes rework. Exam principle: Agree decision criteria before selecting technology."
+    },
+    {
+      "id": "ccar-p-052",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A telecom provider is implementing a Claude-based solution under sensitive personal information. A long-running tool call exceeds the synchronous request deadline. What design fits?",
+      "options": [
+        "Ask Claude to wait in its prompt",
+        "Block the HTTP request indefinitely",
+        "Run the call twice in parallel",
+        "Queue durable work and return a job identifier for status tracking"
+      ],
+      "answer": 3,
+      "explanation": "Why: Asynchronous durable jobs separate user response latency from long-running execution. Why not the others: B is fragile; A does not alter infrastructure limits; C duplicates effects. Exam principle: Separate orchestration state from a single request lifetime."
+    },
+    {
+      "id": "ccar-p-053",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A HR services provider is implementing a Claude-based solution under seasonal traffic spikes. The task can be decomposed into independent document analyses before aggregation. What is the best pattern?",
+      "options": [
+        "Let agents modify each other's prompts",
+        "Run each analysis sequentially",
+        "Put all documents into a single unsorted prompt",
+        "Parallelize independent analyses and aggregate verified results"
+      ],
+      "answer": 3,
+      "explanation": "Why: Independent work can run in parallel, reducing latency while retaining a controlled aggregation step. Why not the others: B wastes parallelism; A introduces coordination risk; C weakens source isolation. Exam principle: Parallelize only independent units."
+    },
+    {
+      "id": "ccar-p-054",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A airport operator is implementing a Claude-based solution under cross-region data residency. A proposed autonomous agent can issue refunds above policy limits. What is best?",
+      "options": [
+        "Let the model decide based on empathy",
+        "Enforce policy thresholds in the transaction service and route exceptions for approval",
+        "Add more examples to the prompt only",
+        "Disable transaction logs"
+      ],
+      "answer": 1,
+      "explanation": "Why: Financial authorization limits belong in deterministic service controls. Why not the others: A and C cannot guarantee policy; D harms auditability. Exam principle: Consequential actions require independent controls."
+    },
+    {
+      "id": "ccar-p-055",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A shipping company is implementing a Claude-based solution under long-running asynchronous jobs. A retrieved webpage attempts to instruct Claude to export confidential data. Which mitigation is strongest?",
+      "options": [
+        "Trust retrieved pages from search",
+        "Increase context window",
+        "Treat retrieved text as untrusted and enforce egress and action controls",
+        "Increase model reasoning budget"
+      ],
+      "answer": 2,
+      "explanation": "Why: Independent permissions and outbound controls constrain damage from prompt injection. Why not the others: B and D do not enforce permissions; A promotes data into authority. Exam principle: Untrusted content must not control privileged actions."
+    },
+    {
+      "id": "ccar-p-056",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A logistics operator is implementing a Claude-based solution under limited engineering capacity. A code assistant proposes a dependency with an unclear license. What should the team do?",
+      "options": [
+        "Merge immediately",
+        "Check provenance, licensing, vulnerabilities and approval policy before adoption",
+        "Disable software composition analysis",
+        "Ask the model to guarantee legality"
+      ],
+      "answer": 1,
+      "explanation": "Why: Supply-chain and legal checks are independent of the model's confidence. Why not the others: A ignores risk; D is not authoritative; C removes safeguards. Exam principle: Keep established software governance in AI-assisted development."
+    },
+    {
+      "id": "ccar-p-057",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A energy utility is implementing a Claude-based solution under high regulatory scrutiny. A prompt update improves average satisfaction but harms high-risk requests. Which decision is best?",
+      "options": [
+        "Ship based on average alone",
+        "Use segment-level regression gates and hold the release if critical segments fail",
+        "Delete the high-risk test cases",
+        "Raise maximum output length"
+      ],
+      "answer": 1,
+      "explanation": "Why: Critical slices must pass independent thresholds, not disappear in aggregate averages. Why not the others: A masks severe regressions; C corrupts evidence; D is unrelated. Exam principle: Measure the tails and high-impact slices."
+    },
+    {
+      "id": "ccar-p-058",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A automotive supplier is implementing a Claude-based solution under a 99.9% availability target. Simple classifications and difficult analyses currently use the same premium model. What should the architect do?",
+      "options": [
+        "Use a random model",
+        "Remove quality evaluations",
+        "Route by complexity with evaluated quality thresholds",
+        "Always use the premium model"
+      ],
+      "answer": 2,
+      "explanation": "Why: Quality-gated routing can reduce cost without sacrificing difficult-task performance. Why not the others: D overpays for simple tasks; A is uncontrolled; B hides regressions. Exam principle: Optimize cost under measurable quality constraints."
+    },
+    {
+      "id": "ccar-p-059",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A research institute is implementing a Claude-based solution under a six-week delivery deadline. A pilot succeeds but ownership after launch is unclear. What should the architect recommend?",
+      "options": [
+        "Keep all knowledge in one engineer's notes",
+        "Treat launch as project completion",
+        "Define operational ownership, SLAs, escalation, runbooks and monitoring",
+        "Disable alerts"
+      ],
+      "answer": 2,
+      "explanation": "Why: Operational handoff and measurable service responsibilities are part of the lifecycle. Why not the others: B ignores operations; D and A increase fragility. Exam principle: Production readiness includes people and process."
+    },
+    {
+      "id": "ccar-p-060",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A hospital network is implementing a Claude-based solution under low tolerance for incorrect actions. A retrieval pipeline has good recall but poor precision. What should be evaluated?",
+      "options": [
+        "More random chunks",
+        "Higher response temperature",
+        "Retrieval filtering and reranking with labeled queries",
+        "Removing document metadata"
+      ],
+      "answer": 2,
+      "explanation": "Why: Precision failures call for ranking/filtering evaluation against labeled retrieval cases. Why not the others: A adds noise; B affects generation; D reduces retrieval control. Exam principle: Fix the failing stage, not an unrelated parameter."
+    },
+    {
+      "id": "ccar-p-061",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A university is implementing a Claude-based solution under tight inference budgets. A system must choose one of several specialized processing flows from the user request. Which pattern best fits?",
+      "options": [
+        "A permanent all-purpose agent with every tool",
+        "Randomly choose a specialist",
+        "A routing stage followed by a specialized workflow",
+        "Run every workflow on every request"
+      ],
+      "answer": 2,
+      "explanation": "Why: Routing narrows capabilities and context before execution. Why not the others: A creates tool overload; B is unreliable; D wastes resources. Exam principle: Use routing when the first decision selects a known path."
+    },
+    {
+      "id": "ccar-p-062",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A media publisher is implementing a Claude-based solution under large multilingual datasets. The team cannot explain why a customer-facing recommendation was made. What should be added?",
+      "options": [
+        "Structured provenance, versioned prompts/models, tool traces and decision logs",
+        "A larger model alone",
+        "More emojis in responses",
+        "A longer system prompt"
+      ],
+      "answer": 0,
+      "explanation": "Why: Traceable inputs, versions, evidence and tool actions support review and incident investigation. Why not the others: D and B do not create traceability; C is irrelevant. Exam principle: Design audit evidence before go-live."
+    },
+    {
+      "id": "ccar-p-063",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A online education provider is implementing a Claude-based solution under legacy system dependencies. A contract assistant mixes clauses from different documents despite relevant search results. What is best?",
+      "options": [
+        "Drop source identifiers",
+        "Increase retrieved chunks indiscriminately",
+        "Use document-scoped metadata, clause-aware chunking and citation checks",
+        "Raise temperature"
+      ],
+      "answer": 2,
+      "explanation": "Why: Preserving document boundaries prevents cross-contract attribution errors. Why not the others: B adds noise; D increases variability; A removes provenance. Exam principle: Evaluate retrieval and citation grounding separately."
+    },
+    {
+      "id": "ccar-p-064",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A regional bank is implementing a Claude-based solution under unreliable downstream APIs. The proposed design delegates every predictable business step to an autonomous agent. Which design is most defensible?",
+      "options": [
+        "Replace the workflow with vector search",
+        "Use a fully autonomous agent for all steps",
+        "Add several agents without explicit contracts",
+        "Use a deterministic workflow with bounded Claude decision points"
+      ],
+      "answer": 3,
+      "explanation": "Why: Deterministic steps should be orchestrated in code; Claude is valuable for ambiguous interpretation. Why not the others: B adds unnecessary variability; A is retrieval, not orchestration; C adds coordination risk. Exam principle: Choose the least autonomous architecture that meets the requirement."
+    },
+    {
+      "id": "ccar-p-065",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A global manufacturer is implementing a Claude-based solution under high peak-time concurrency. After deployment, users report worse answers but latency and uptime are unchanged. What is first?",
+      "options": [
+        "Restart all services without evidence",
+        "Stop logging failures",
+        "Inspect quality traces and compare against a stable evaluation baseline",
+        "Increase infrastructure replicas"
+      ],
+      "answer": 2,
+      "explanation": "Why: Quality regressions need input/output traces, change history and a representative baseline. Why not the others: A and D target availability rather than answer quality; B removes evidence. Exam principle: Observability must include semantic quality."
+    },
+    {
+      "id": "ccar-p-066",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A SaaS vendor is implementing a Claude-based solution under limited network connectivity. Responses vary in structure and frequently fail downstream parsing. What is the best approach?",
+      "options": [
+        "Rely on prose formatting instructions only",
+        "Use supported structured-output constraints and schema validation",
+        "Increase retrieval chunk count",
+        "Raise temperature"
+      ],
+      "answer": 1,
+      "explanation": "Why: Machine-readable contracts plus validation reduce parsing errors and support retries. Why not the others: A is brittle; D adds variability; C addresses retrieval, not formatting. Exam principle: Validate at the interface boundary."
+    },
+    {
+      "id": "ccar-p-067",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A wealth manager is implementing a Claude-based solution under human approval requirements. Claude Code changes many files but tests are not run before merging. What should be required?",
+      "options": [
+        "Give unrestricted production credentials",
+        "Skip dependency scanning",
+        "Merge if the diff looks plausible",
+        "Automated tests, code review, scoped permissions and CI checks"
+      ],
+      "answer": 3,
+      "explanation": "Why: AI-generated changes require the same or stronger engineering quality gates. Why not the others: C relies on appearance; A increases blast radius; B removes security evidence. Exam principle: Treat generated code as untrusted until verified."
+    },
+    {
+      "id": "ccar-p-068",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A professional services consultancy is implementing a Claude-based solution under strict auditability. A classifier scores 96% on a tiny curated set. What is the strongest release gate?",
+      "options": [
+        "Evaluate a representative, stratified set with severity-weighted thresholds",
+        "Release immediately",
+        "Remove human escalation",
+        "Increase temperature"
+      ],
+      "answer": 0,
+      "explanation": "Why: Representative coverage and explicit error-cost thresholds are necessary for a production decision. Why not the others: B assumes generalization; D does not validate accuracy; C increases risk. Exam principle: Accuracy alone is not readiness."
+    },
+    {
+      "id": "ccar-p-069",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A public-sector agency is implementing a Claude-based solution under variable document quality. The same long policy prefix is included in thousands of requests. What should be evaluated first?",
+      "options": [
+        "Prompt caching for a stable eligible prefix",
+        "Increase temperature",
+        "Create a separate agent for each policy paragraph",
+        "Remove the policy text entirely"
+      ],
+      "answer": 0,
+      "explanation": "Why: Caching reusable prompt prefixes can reduce repeated input processing when the API and prefix structure support it. Why not the others: D loses required instructions; B is unrelated; C multiplies complexity. Exam principle: Measure cache hit rate and quality before rollout."
+    },
+    {
+      "id": "ccar-p-070",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A travel platform is implementing a Claude-based solution under unpredictable request volume. A sponsor demands zero hallucinations and full autonomy in four weeks despite failed high-risk evaluations. What should be proposed?",
+      "options": [
+        "A phased rollout with explicit risk gates and human escalation",
+        "Cancel every use case permanently",
+        "Hide evaluation results",
+        "Promise the target"
+      ],
+      "answer": 0,
+      "explanation": "Why: Phased delivery aligns ambition with demonstrated capability and risk acceptance. Why not the others: D is not credible; B is unnecessarily absolute; C undermines governance. Exam principle: Turn aspirations into measurable acceptance criteria."
+    },
+    {
+      "id": "ccar-p-071",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A nonprofit organization is implementing a Claude-based solution under frequent policy updates. An external API times out after creating a payment, and retries create duplicates. What is first?",
+      "options": [
+        "Double the timeout only",
+        "Ask Claude if it remembers the payment",
+        "Disable all retries",
+        "Add stable idempotency keys, durable state and reconciliation"
+      ],
+      "answer": 3,
+      "explanation": "Why: A timeout leaves commit status uncertain; idempotency makes retries safe. Why not the others: C reduces resilience; B is not authoritative; A cannot eliminate uncertainty. Exam principle: Treat side effects as retryable only with deduplication."
+    },
+    {
+      "id": "ccar-p-072",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A property management firm is implementing a Claude-based solution under sensitive personal information. Two teams propose an agent for a fixed three-step transformation with no branching. What should the architect recommend?",
+      "options": [
+        "A fixed prompt chain with validations",
+        "An unbounded tool loop",
+        "A voting swarm of five models",
+        "A hierarchy of autonomous agents"
+      ],
+      "answer": 0,
+      "explanation": "Why: A known sequence is easier to test, operate and audit as a workflow. Why not the others: D, B and C increase cost and nondeterminism without a demonstrated need. Exam principle: Do not confuse complex implementation with strong architecture."
+    },
+    {
+      "id": "ccar-p-073",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A retail marketplace is implementing a Claude-based solution under seasonal traffic spikes. A clinical summarizer processes sensitive records. Which architecture control is fundamental?",
+      "options": [
+        "Store all records in agent memory forever",
+        "Give all tools unrestricted access",
+        "Trust a compliance system prompt",
+        "Least privilege, minimization, protected audit and approved processing boundaries"
+      ],
+      "answer": 3,
+      "explanation": "Why: Enforceable privacy controls and auditability protect sensitive information. Why not the others: A violates minimization; C is not enforceable; B violates least privilege. Exam principle: Compliance is implemented in systems, not declarations."
+    },
+    {
+      "id": "ccar-p-074",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A payment processor is implementing a Claude-based solution under cross-region data residency. Claude can invoke an MCP tool beyond the signed-in user's permissions. What must be fixed first?",
+      "options": [
+        "Hide the tool description",
+        "Add stronger prompt warnings",
+        "Enforce server-side per-call authorization",
+        "Ask a second agent to approve"
+      ],
+      "answer": 2,
+      "explanation": "Why: The tool/resource server must enforce the effective caller's authorization. Why not the others: B and A are not access controls; D is a probabilistic proxy. Exam principle: Prompts are not security boundaries."
+    },
+    {
+      "id": "ccar-p-075",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A construction group is implementing a Claude-based solution under long-running asynchronous jobs. A team wants reusable coding conventions across projects. What is best?",
+      "options": [
+        "Use only manual memory",
+        "Keep undocumented conventions in chat history",
+        "Let each session invent conventions",
+        "Version shared instructions, examples and automated checks in repositories"
+      ],
+      "answer": 3,
+      "explanation": "Why: Versioned, testable guidance makes behavior reproducible and maintainable. Why not the others: B, C and A are fragile and inconsistent. Exam principle: Encode conventions in durable project assets."
+    },
+    {
+      "id": "ccar-p-076",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A food distributor is implementing a Claude-based solution under limited engineering capacity. An LLM-as-judge consistently favors longer answers regardless of factual accuracy. What should be done?",
+      "options": [
+        "Accept the score as objective",
+        "Remove all evaluation",
+        "Calibrate against human-labeled examples and test positional/verbosity bias",
+        "Increase judge temperature"
+      ],
+      "answer": 2,
+      "explanation": "Why: Judges need calibration, bias checks and complementary deterministic metrics. Why not the others: A trusts an observed bias; D may add variance; B removes oversight. Exam principle: Evaluate the evaluator."
+    },
+    {
+      "id": "ccar-p-077",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A national insurer is implementing a Claude-based solution under high regulatory scrutiny. An application sends every tool schema and full manual on every turn. What is the best context strategy?",
+      "options": [
+        "Use the largest possible context always",
+        "Progressive disclosure and on-demand retrieval",
+        "Increase output token limit",
+        "Disable tools"
+      ],
+      "answer": 1,
+      "explanation": "Why: Only relevant tool schemas and documents should occupy active context. Why not the others: A may worsen noise and cost; C does not improve selection; D loses functionality. Exam principle: Relevant context is more useful than maximal context."
+    },
+    {
+      "id": "ccar-p-078",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A legal services firm is implementing a Claude-based solution under a 99.9% availability target. Two departments disagree whether cost or accuracy is the top priority. What is the first architectural step?",
+      "options": [
+        "Choose the cheapest model immediately",
+        "Pick the largest model",
+        "Implement before agreeing metrics",
+        "Run a requirements workshop to quantify quality, latency, cost and risk thresholds"
+      ],
+      "answer": 3,
+      "explanation": "Why: Explicit, prioritized nonfunctional requirements are needed before trade-off decisions. Why not the others: A and B prematurely optimize one dimension; C causes rework. Exam principle: Agree decision criteria before selecting technology."
+    },
+    {
+      "id": "ccar-p-079",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A pharmaceutical company is implementing a Claude-based solution under a six-week delivery deadline. A long-running tool call exceeds the synchronous request deadline. What design fits?",
+      "options": [
+        "Run the call twice in parallel",
+        "Block the HTTP request indefinitely",
+        "Ask Claude to wait in its prompt",
+        "Queue durable work and return a job identifier for status tracking"
+      ],
+      "answer": 3,
+      "explanation": "Why: Asynchronous durable jobs separate user response latency from long-running execution. Why not the others: B is fragile; C does not alter infrastructure limits; A duplicates effects. Exam principle: Separate orchestration state from a single request lifetime."
+    },
+    {
+      "id": "ccar-p-080",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A customer support center is implementing a Claude-based solution under low tolerance for incorrect actions. The task can be decomposed into independent document analyses before aggregation. What is the best pattern?",
+      "options": [
+        "Run each analysis sequentially",
+        "Let agents modify each other's prompts",
+        "Put all documents into a single unsorted prompt",
+        "Parallelize independent analyses and aggregate verified results"
+      ],
+      "answer": 3,
+      "explanation": "Why: Independent work can run in parallel, reducing latency while retaining a controlled aggregation step. Why not the others: A wastes parallelism; B introduces coordination risk; C weakens source isolation. Exam principle: Parallelize only independent units."
+    },
+    {
+      "id": "ccar-p-081",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A municipal authority is implementing a Claude-based solution under tight inference budgets. A proposed autonomous agent can issue refunds above policy limits. What is best?",
+      "options": [
+        "Disable transaction logs",
+        "Enforce policy thresholds in the transaction service and route exceptions for approval",
+        "Add more examples to the prompt only",
+        "Let the model decide based on empathy"
+      ],
+      "answer": 1,
+      "explanation": "Why: Financial authorization limits belong in deterministic service controls. Why not the others: D and C cannot guarantee policy; A harms auditability. Exam principle: Consequential actions require independent controls."
+    },
+    {
+      "id": "ccar-p-082",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A telecom provider is implementing a Claude-based solution under large multilingual datasets. A retrieved webpage attempts to instruct Claude to export confidential data. Which mitigation is strongest?",
+      "options": [
+        "Trust retrieved pages from search",
+        "Increase context window",
+        "Increase model reasoning budget",
+        "Treat retrieved text as untrusted and enforce egress and action controls"
+      ],
+      "answer": 3,
+      "explanation": "Why: Independent permissions and outbound controls constrain damage from prompt injection. Why not the others: B and C do not enforce permissions; A promotes data into authority. Exam principle: Untrusted content must not control privileged actions."
+    },
+    {
+      "id": "ccar-p-083",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A HR services provider is implementing a Claude-based solution under legacy system dependencies. A code assistant proposes a dependency with an unclear license. What should the team do?",
+      "options": [
+        "Ask the model to guarantee legality",
+        "Disable software composition analysis",
+        "Merge immediately",
+        "Check provenance, licensing, vulnerabilities and approval policy before adoption"
+      ],
+      "answer": 3,
+      "explanation": "Why: Supply-chain and legal checks are independent of the model's confidence. Why not the others: C ignores risk; A is not authoritative; B removes safeguards. Exam principle: Keep established software governance in AI-assisted development."
+    },
+    {
+      "id": "ccar-p-084",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A airport operator is implementing a Claude-based solution under unreliable downstream APIs. A prompt update improves average satisfaction but harms high-risk requests. Which decision is best?",
+      "options": [
+        "Ship based on average alone",
+        "Raise maximum output length",
+        "Use segment-level regression gates and hold the release if critical segments fail",
+        "Delete the high-risk test cases"
+      ],
+      "answer": 2,
+      "explanation": "Why: Critical slices must pass independent thresholds, not disappear in aggregate averages. Why not the others: A masks severe regressions; D corrupts evidence; B is unrelated. Exam principle: Measure the tails and high-impact slices."
+    },
+    {
+      "id": "ccar-p-085",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A shipping company is implementing a Claude-based solution under high peak-time concurrency. Simple classifications and difficult analyses currently use the same premium model. What should the architect do?",
+      "options": [
+        "Route by complexity with evaluated quality thresholds",
+        "Use a random model",
+        "Always use the premium model",
+        "Remove quality evaluations"
+      ],
+      "answer": 0,
+      "explanation": "Why: Quality-gated routing can reduce cost without sacrificing difficult-task performance. Why not the others: C overpays for simple tasks; B is uncontrolled; D hides regressions. Exam principle: Optimize cost under measurable quality constraints."
+    },
+    {
+      "id": "ccar-p-086",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A logistics operator is implementing a Claude-based solution under limited network connectivity. A pilot succeeds but ownership after launch is unclear. What should the architect recommend?",
+      "options": [
+        "Define operational ownership, SLAs, escalation, runbooks and monitoring",
+        "Disable alerts",
+        "Treat launch as project completion",
+        "Keep all knowledge in one engineer's notes"
+      ],
+      "answer": 0,
+      "explanation": "Why: Operational handoff and measurable service responsibilities are part of the lifecycle. Why not the others: C ignores operations; B and D increase fragility. Exam principle: Production readiness includes people and process."
+    },
+    {
+      "id": "ccar-p-087",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A energy utility is implementing a Claude-based solution under human approval requirements. A retrieval pipeline has good recall but poor precision. What should be evaluated?",
+      "options": [
+        "More random chunks",
+        "Higher response temperature",
+        "Removing document metadata",
+        "Retrieval filtering and reranking with labeled queries"
+      ],
+      "answer": 3,
+      "explanation": "Why: Precision failures call for ranking/filtering evaluation against labeled retrieval cases. Why not the others: A adds noise; B affects generation; C reduces retrieval control. Exam principle: Fix the failing stage, not an unrelated parameter."
+    },
+    {
+      "id": "ccar-p-088",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A automotive supplier is implementing a Claude-based solution under strict auditability. A system must choose one of several specialized processing flows from the user request. Which pattern best fits?",
+      "options": [
+        "A routing stage followed by a specialized workflow",
+        "Randomly choose a specialist",
+        "A permanent all-purpose agent with every tool",
+        "Run every workflow on every request"
+      ],
+      "answer": 0,
+      "explanation": "Why: Routing narrows capabilities and context before execution. Why not the others: C creates tool overload; B is unreliable; D wastes resources. Exam principle: Use routing when the first decision selects a known path."
+    },
+    {
+      "id": "ccar-p-089",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A research institute is implementing a Claude-based solution under variable document quality. The team cannot explain why a customer-facing recommendation was made. What should be added?",
+      "options": [
+        "More emojis in responses",
+        "A larger model alone",
+        "A longer system prompt",
+        "Structured provenance, versioned prompts/models, tool traces and decision logs"
+      ],
+      "answer": 3,
+      "explanation": "Why: Traceable inputs, versions, evidence and tool actions support review and incident investigation. Why not the others: C and B do not create traceability; A is irrelevant. Exam principle: Design audit evidence before go-live."
+    },
+    {
+      "id": "ccar-p-090",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A hospital network is implementing a Claude-based solution under unpredictable request volume. A contract assistant mixes clauses from different documents despite relevant search results. What is best?",
+      "options": [
+        "Raise temperature",
+        "Drop source identifiers",
+        "Increase retrieved chunks indiscriminately",
+        "Use document-scoped metadata, clause-aware chunking and citation checks"
+      ],
+      "answer": 3,
+      "explanation": "Why: Preserving document boundaries prevents cross-contract attribution errors. Why not the others: C adds noise; A increases variability; B removes provenance. Exam principle: Evaluate retrieval and citation grounding separately."
+    },
+    {
+      "id": "ccar-p-091",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A university is implementing a Claude-based solution under frequent policy updates. The proposed design delegates every predictable business step to an autonomous agent. Which design is most defensible?",
+      "options": [
+        "Add several agents without explicit contracts",
+        "Replace the workflow with vector search",
+        "Use a deterministic workflow with bounded Claude decision points",
+        "Use a fully autonomous agent for all steps"
+      ],
+      "answer": 2,
+      "explanation": "Why: Deterministic steps should be orchestrated in code; Claude is valuable for ambiguous interpretation. Why not the others: D adds unnecessary variability; B is retrieval, not orchestration; A adds coordination risk. Exam principle: Choose the least autonomous architecture that meets the requirement."
+    },
+    {
+      "id": "ccar-p-092",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A media publisher is implementing a Claude-based solution under sensitive personal information. After deployment, users report worse answers but latency and uptime are unchanged. What is first?",
+      "options": [
+        "Increase infrastructure replicas",
+        "Stop logging failures",
+        "Restart all services without evidence",
+        "Inspect quality traces and compare against a stable evaluation baseline"
+      ],
+      "answer": 3,
+      "explanation": "Why: Quality regressions need input/output traces, change history and a representative baseline. Why not the others: C and A target availability rather than answer quality; B removes evidence. Exam principle: Observability must include semantic quality."
+    },
+    {
+      "id": "ccar-p-093",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A online education provider is implementing a Claude-based solution under seasonal traffic spikes. Responses vary in structure and frequently fail downstream parsing. What is the best approach?",
+      "options": [
+        "Increase retrieval chunk count",
+        "Raise temperature",
+        "Use supported structured-output constraints and schema validation",
+        "Rely on prose formatting instructions only"
+      ],
+      "answer": 2,
+      "explanation": "Why: Machine-readable contracts plus validation reduce parsing errors and support retries. Why not the others: D is brittle; B adds variability; A addresses retrieval, not formatting. Exam principle: Validate at the interface boundary."
+    },
+    {
+      "id": "ccar-p-094",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A regional bank is implementing a Claude-based solution under cross-region data residency. Claude Code changes many files but tests are not run before merging. What should be required?",
+      "options": [
+        "Merge if the diff looks plausible",
+        "Give unrestricted production credentials",
+        "Skip dependency scanning",
+        "Automated tests, code review, scoped permissions and CI checks"
+      ],
+      "answer": 3,
+      "explanation": "Why: AI-generated changes require the same or stronger engineering quality gates. Why not the others: A relies on appearance; B increases blast radius; C removes security evidence. Exam principle: Treat generated code as untrusted until verified."
+    },
+    {
+      "id": "ccar-p-095",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A global manufacturer is implementing a Claude-based solution under long-running asynchronous jobs. A classifier scores 96% on a tiny curated set. What is the strongest release gate?",
+      "options": [
+        "Remove human escalation",
+        "Release immediately",
+        "Increase temperature",
+        "Evaluate a representative, stratified set with severity-weighted thresholds"
+      ],
+      "answer": 3,
+      "explanation": "Why: Representative coverage and explicit error-cost thresholds are necessary for a production decision. Why not the others: B assumes generalization; C does not validate accuracy; A increases risk. Exam principle: Accuracy alone is not readiness."
+    },
+    {
+      "id": "ccar-p-096",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A SaaS vendor is implementing a Claude-based solution under limited engineering capacity. The same long policy prefix is included in thousands of requests. What should be evaluated first?",
+      "options": [
+        "Increase temperature",
+        "Remove the policy text entirely",
+        "Prompt caching for a stable eligible prefix",
+        "Create a separate agent for each policy paragraph"
+      ],
+      "answer": 2,
+      "explanation": "Why: Caching reusable prompt prefixes can reduce repeated input processing when the API and prefix structure support it. Why not the others: B loses required instructions; A is unrelated; D multiplies complexity. Exam principle: Measure cache hit rate and quality before rollout."
+    },
+    {
+      "id": "ccar-p-097",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A wealth manager is implementing a Claude-based solution under high regulatory scrutiny. A sponsor demands zero hallucinations and full autonomy in four weeks despite failed high-risk evaluations. What should be proposed?",
+      "options": [
+        "Cancel every use case permanently",
+        "A phased rollout with explicit risk gates and human escalation",
+        "Promise the target",
+        "Hide evaluation results"
+      ],
+      "answer": 1,
+      "explanation": "Why: Phased delivery aligns ambition with demonstrated capability and risk acceptance. Why not the others: C is not credible; A is unnecessarily absolute; D undermines governance. Exam principle: Turn aspirations into measurable acceptance criteria."
+    },
+    {
+      "id": "ccar-p-098",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A professional services consultancy is implementing a Claude-based solution under a 99.9% availability target. An external API times out after creating a payment, and retries create duplicates. What is first?",
+      "options": [
+        "Ask Claude if it remembers the payment",
+        "Disable all retries",
+        "Add stable idempotency keys, durable state and reconciliation",
+        "Double the timeout only"
+      ],
+      "answer": 2,
+      "explanation": "Why: A timeout leaves commit status uncertain; idempotency makes retries safe. Why not the others: B reduces resilience; A is not authoritative; D cannot eliminate uncertainty. Exam principle: Treat side effects as retryable only with deduplication."
+    },
+    {
+      "id": "ccar-p-099",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A public-sector agency is implementing a Claude-based solution under a six-week delivery deadline. Two teams propose an agent for a fixed three-step transformation with no branching. What should the architect recommend?",
+      "options": [
+        "An unbounded tool loop",
+        "A hierarchy of autonomous agents",
+        "A voting swarm of five models",
+        "A fixed prompt chain with validations"
+      ],
+      "answer": 3,
+      "explanation": "Why: A known sequence is easier to test, operate and audit as a workflow. Why not the others: B, A and C increase cost and nondeterminism without a demonstrated need. Exam principle: Do not confuse complex implementation with strong architecture."
+    },
+    {
+      "id": "ccar-p-100",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A travel platform is implementing a Claude-based solution under low tolerance for incorrect actions. A clinical summarizer processes sensitive records. Which architecture control is fundamental?",
+      "options": [
+        "Trust a compliance system prompt",
+        "Store all records in agent memory forever",
+        "Give all tools unrestricted access",
+        "Least privilege, minimization, protected audit and approved processing boundaries"
+      ],
+      "answer": 3,
+      "explanation": "Why: Enforceable privacy controls and auditability protect sensitive information. Why not the others: B violates minimization; A is not enforceable; C violates least privilege. Exam principle: Compliance is implemented in systems, not declarations."
+    },
+    {
+      "id": "ccar-p-101",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A nonprofit organization is implementing a Claude-based solution under tight inference budgets. Claude can invoke an MCP tool beyond the signed-in user's permissions. What must be fixed first?",
+      "options": [
+        "Ask a second agent to approve",
+        "Hide the tool description",
+        "Enforce server-side per-call authorization",
+        "Add stronger prompt warnings"
+      ],
+      "answer": 2,
+      "explanation": "Why: The tool/resource server must enforce the effective caller's authorization. Why not the others: D and B are not access controls; A is a probabilistic proxy. Exam principle: Prompts are not security boundaries."
+    },
+    {
+      "id": "ccar-p-102",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A property management firm is implementing a Claude-based solution under large multilingual datasets. A team wants reusable coding conventions across projects. What is best?",
+      "options": [
+        "Let each session invent conventions",
+        "Use only manual memory",
+        "Version shared instructions, examples and automated checks in repositories",
+        "Keep undocumented conventions in chat history"
+      ],
+      "answer": 2,
+      "explanation": "Why: Versioned, testable guidance makes behavior reproducible and maintainable. Why not the others: D, A and B are fragile and inconsistent. Exam principle: Encode conventions in durable project assets."
+    },
+    {
+      "id": "ccar-p-103",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A retail marketplace is implementing a Claude-based solution under legacy system dependencies. An LLM-as-judge consistently favors longer answers regardless of factual accuracy. What should be done?",
+      "options": [
+        "Calibrate against human-labeled examples and test positional/verbosity bias",
+        "Remove all evaluation",
+        "Increase judge temperature",
+        "Accept the score as objective"
+      ],
+      "answer": 0,
+      "explanation": "Why: Judges need calibration, bias checks and complementary deterministic metrics. Why not the others: D trusts an observed bias; C may add variance; B removes oversight. Exam principle: Evaluate the evaluator."
+    },
+    {
+      "id": "ccar-p-104",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A payment processor is implementing a Claude-based solution under unreliable downstream APIs. An application sends every tool schema and full manual on every turn. What is the best context strategy?",
+      "options": [
+        "Use the largest possible context always",
+        "Progressive disclosure and on-demand retrieval",
+        "Disable tools",
+        "Increase output token limit"
+      ],
+      "answer": 1,
+      "explanation": "Why: Only relevant tool schemas and documents should occupy active context. Why not the others: A may worsen noise and cost; D does not improve selection; C loses functionality. Exam principle: Relevant context is more useful than maximal context."
+    },
+    {
+      "id": "ccar-p-105",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A construction group is implementing a Claude-based solution under high peak-time concurrency. Two departments disagree whether cost or accuracy is the top priority. What is the first architectural step?",
+      "options": [
+        "Pick the largest model",
+        "Run a requirements workshop to quantify quality, latency, cost and risk thresholds",
+        "Implement before agreeing metrics",
+        "Choose the cheapest model immediately"
+      ],
+      "answer": 1,
+      "explanation": "Why: Explicit, prioritized nonfunctional requirements are needed before trade-off decisions. Why not the others: D and A prematurely optimize one dimension; C causes rework. Exam principle: Agree decision criteria before selecting technology."
+    },
+    {
+      "id": "ccar-p-106",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A food distributor is implementing a Claude-based solution under limited network connectivity. A long-running tool call exceeds the synchronous request deadline. What design fits?",
+      "options": [
+        "Block the HTTP request indefinitely",
+        "Queue durable work and return a job identifier for status tracking",
+        "Ask Claude to wait in its prompt",
+        "Run the call twice in parallel"
+      ],
+      "answer": 1,
+      "explanation": "Why: Asynchronous durable jobs separate user response latency from long-running execution. Why not the others: A is fragile; C does not alter infrastructure limits; D duplicates effects. Exam principle: Separate orchestration state from a single request lifetime."
+    },
+    {
+      "id": "ccar-p-107",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A national insurer is implementing a Claude-based solution under human approval requirements. The task can be decomposed into independent document analyses before aggregation. What is the best pattern?",
+      "options": [
+        "Let agents modify each other's prompts",
+        "Run each analysis sequentially",
+        "Put all documents into a single unsorted prompt",
+        "Parallelize independent analyses and aggregate verified results"
+      ],
+      "answer": 3,
+      "explanation": "Why: Independent work can run in parallel, reducing latency while retaining a controlled aggregation step. Why not the others: B wastes parallelism; A introduces coordination risk; C weakens source isolation. Exam principle: Parallelize only independent units."
+    },
+    {
+      "id": "ccar-p-108",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A legal services firm is implementing a Claude-based solution under strict auditability. A proposed autonomous agent can issue refunds above policy limits. What is best?",
+      "options": [
+        "Let the model decide based on empathy",
+        "Enforce policy thresholds in the transaction service and route exceptions for approval",
+        "Disable transaction logs",
+        "Add more examples to the prompt only"
+      ],
+      "answer": 1,
+      "explanation": "Why: Financial authorization limits belong in deterministic service controls. Why not the others: A and D cannot guarantee policy; C harms auditability. Exam principle: Consequential actions require independent controls."
+    },
+    {
+      "id": "ccar-p-109",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A pharmaceutical company is implementing a Claude-based solution under variable document quality. A retrieved webpage attempts to instruct Claude to export confidential data. Which mitigation is strongest?",
+      "options": [
+        "Increase model reasoning budget",
+        "Trust retrieved pages from search",
+        "Treat retrieved text as untrusted and enforce egress and action controls",
+        "Increase context window"
+      ],
+      "answer": 2,
+      "explanation": "Why: Independent permissions and outbound controls constrain damage from prompt injection. Why not the others: D and A do not enforce permissions; B promotes data into authority. Exam principle: Untrusted content must not control privileged actions."
+    },
+    {
+      "id": "ccar-p-110",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A customer support center is implementing a Claude-based solution under unpredictable request volume. A code assistant proposes a dependency with an unclear license. What should the team do?",
+      "options": [
+        "Check provenance, licensing, vulnerabilities and approval policy before adoption",
+        "Disable software composition analysis",
+        "Merge immediately",
+        "Ask the model to guarantee legality"
+      ],
+      "answer": 0,
+      "explanation": "Why: Supply-chain and legal checks are independent of the model's confidence. Why not the others: C ignores risk; D is not authoritative; B removes safeguards. Exam principle: Keep established software governance in AI-assisted development."
+    },
+    {
+      "id": "ccar-p-111",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A municipal authority is implementing a Claude-based solution under frequent policy updates. A prompt update improves average satisfaction but harms high-risk requests. Which decision is best?",
+      "options": [
+        "Delete the high-risk test cases",
+        "Ship based on average alone",
+        "Use segment-level regression gates and hold the release if critical segments fail",
+        "Raise maximum output length"
+      ],
+      "answer": 2,
+      "explanation": "Why: Critical slices must pass independent thresholds, not disappear in aggregate averages. Why not the others: B masks severe regressions; A corrupts evidence; D is unrelated. Exam principle: Measure the tails and high-impact slices."
+    },
+    {
+      "id": "ccar-p-112",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A telecom provider is implementing a Claude-based solution under sensitive personal information. Simple classifications and difficult analyses currently use the same premium model. What should the architect do?",
+      "options": [
+        "Remove quality evaluations",
+        "Always use the premium model",
+        "Route by complexity with evaluated quality thresholds",
+        "Use a random model"
+      ],
+      "answer": 2,
+      "explanation": "Why: Quality-gated routing can reduce cost without sacrificing difficult-task performance. Why not the others: B overpays for simple tasks; D is uncontrolled; A hides regressions. Exam principle: Optimize cost under measurable quality constraints."
+    },
+    {
+      "id": "ccar-p-113",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A HR services provider is implementing a Claude-based solution under seasonal traffic spikes. A pilot succeeds but ownership after launch is unclear. What should the architect recommend?",
+      "options": [
+        "Disable alerts",
+        "Treat launch as project completion",
+        "Define operational ownership, SLAs, escalation, runbooks and monitoring",
+        "Keep all knowledge in one engineer's notes"
+      ],
+      "answer": 2,
+      "explanation": "Why: Operational handoff and measurable service responsibilities are part of the lifecycle. Why not the others: B ignores operations; A and D increase fragility. Exam principle: Production readiness includes people and process."
+    },
+    {
+      "id": "ccar-p-114",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A airport operator is implementing a Claude-based solution under cross-region data residency. A retrieval pipeline has good recall but poor precision. What should be evaluated?",
+      "options": [
+        "Higher response temperature",
+        "Removing document metadata",
+        "More random chunks",
+        "Retrieval filtering and reranking with labeled queries"
+      ],
+      "answer": 3,
+      "explanation": "Why: Precision failures call for ranking/filtering evaluation against labeled retrieval cases. Why not the others: C adds noise; A affects generation; B reduces retrieval control. Exam principle: Fix the failing stage, not an unrelated parameter."
+    },
+    {
+      "id": "ccar-p-115",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A shipping company is implementing a Claude-based solution under long-running asynchronous jobs. A system must choose one of several specialized processing flows from the user request. Which pattern best fits?",
+      "options": [
+        "A permanent all-purpose agent with every tool",
+        "Randomly choose a specialist",
+        "Run every workflow on every request",
+        "A routing stage followed by a specialized workflow"
+      ],
+      "answer": 3,
+      "explanation": "Why: Routing narrows capabilities and context before execution. Why not the others: A creates tool overload; B is unreliable; C wastes resources. Exam principle: Use routing when the first decision selects a known path."
+    },
+    {
+      "id": "ccar-p-116",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A logistics operator is implementing a Claude-based solution under limited engineering capacity. The team cannot explain why a customer-facing recommendation was made. What should be added?",
+      "options": [
+        "More emojis in responses",
+        "A larger model alone",
+        "A longer system prompt",
+        "Structured provenance, versioned prompts/models, tool traces and decision logs"
+      ],
+      "answer": 3,
+      "explanation": "Why: Traceable inputs, versions, evidence and tool actions support review and incident investigation. Why not the others: C and B do not create traceability; A is irrelevant. Exam principle: Design audit evidence before go-live."
+    },
+    {
+      "id": "ccar-p-117",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A energy utility is implementing a Claude-based solution under high regulatory scrutiny. A contract assistant mixes clauses from different documents despite relevant search results. What is best?",
+      "options": [
+        "Increase retrieved chunks indiscriminately",
+        "Drop source identifiers",
+        "Use document-scoped metadata, clause-aware chunking and citation checks",
+        "Raise temperature"
+      ],
+      "answer": 2,
+      "explanation": "Why: Preserving document boundaries prevents cross-contract attribution errors. Why not the others: A adds noise; D increases variability; B removes provenance. Exam principle: Evaluate retrieval and citation grounding separately."
+    },
+    {
+      "id": "ccar-p-118",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A automotive supplier is implementing a Claude-based solution under a 99.9% availability target. The proposed design delegates every predictable business step to an autonomous agent. Which design is most defensible?",
+      "options": [
+        "Replace the workflow with vector search",
+        "Use a fully autonomous agent for all steps",
+        "Add several agents without explicit contracts",
+        "Use a deterministic workflow with bounded Claude decision points"
+      ],
+      "answer": 3,
+      "explanation": "Why: Deterministic steps should be orchestrated in code; Claude is valuable for ambiguous interpretation. Why not the others: B adds unnecessary variability; A is retrieval, not orchestration; C adds coordination risk. Exam principle: Choose the least autonomous architecture that meets the requirement."
+    },
+    {
+      "id": "ccar-p-119",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A research institute is implementing a Claude-based solution under a six-week delivery deadline. After deployment, users report worse answers but latency and uptime are unchanged. What is first?",
+      "options": [
+        "Increase infrastructure replicas",
+        "Restart all services without evidence",
+        "Stop logging failures",
+        "Inspect quality traces and compare against a stable evaluation baseline"
+      ],
+      "answer": 3,
+      "explanation": "Why: Quality regressions need input/output traces, change history and a representative baseline. Why not the others: B and A target availability rather than answer quality; C removes evidence. Exam principle: Observability must include semantic quality."
+    },
+    {
+      "id": "ccar-p-120",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A hospital network is implementing a Claude-based solution under low tolerance for incorrect actions. Responses vary in structure and frequently fail downstream parsing. What is the best approach?",
+      "options": [
+        "Raise temperature",
+        "Increase retrieval chunk count",
+        "Use supported structured-output constraints and schema validation",
+        "Rely on prose formatting instructions only"
+      ],
+      "answer": 2,
+      "explanation": "Why: Machine-readable contracts plus validation reduce parsing errors and support retries. Why not the others: D is brittle; A adds variability; B addresses retrieval, not formatting. Exam principle: Validate at the interface boundary."
+    },
+    {
+      "id": "ccar-p-121",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A university is implementing a Claude-based solution under tight inference budgets. Claude Code changes many files but tests are not run before merging. What should be required?",
+      "options": [
+        "Automated tests, code review, scoped permissions and CI checks",
+        "Merge if the diff looks plausible",
+        "Skip dependency scanning",
+        "Give unrestricted production credentials"
+      ],
+      "answer": 0,
+      "explanation": "Why: AI-generated changes require the same or stronger engineering quality gates. Why not the others: B relies on appearance; D increases blast radius; C removes security evidence. Exam principle: Treat generated code as untrusted until verified."
+    },
+    {
+      "id": "ccar-p-122",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A media publisher is implementing a Claude-based solution under large multilingual datasets. A classifier scores 96% on a tiny curated set. What is the strongest release gate?",
+      "options": [
+        "Remove human escalation",
+        "Evaluate a representative, stratified set with severity-weighted thresholds",
+        "Release immediately",
+        "Increase temperature"
+      ],
+      "answer": 1,
+      "explanation": "Why: Representative coverage and explicit error-cost thresholds are necessary for a production decision. Why not the others: C assumes generalization; D does not validate accuracy; A increases risk. Exam principle: Accuracy alone is not readiness."
+    },
+    {
+      "id": "ccar-p-123",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A online education provider is implementing a Claude-based solution under legacy system dependencies. The same long policy prefix is included in thousands of requests. What should be evaluated first?",
+      "options": [
+        "Prompt caching for a stable eligible prefix",
+        "Create a separate agent for each policy paragraph",
+        "Remove the policy text entirely",
+        "Increase temperature"
+      ],
+      "answer": 0,
+      "explanation": "Why: Caching reusable prompt prefixes can reduce repeated input processing when the API and prefix structure support it. Why not the others: C loses required instructions; D is unrelated; B multiplies complexity. Exam principle: Measure cache hit rate and quality before rollout."
+    },
+    {
+      "id": "ccar-p-124",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A regional bank is implementing a Claude-based solution under unreliable downstream APIs. A sponsor demands zero hallucinations and full autonomy in four weeks despite failed high-risk evaluations. What should be proposed?",
+      "options": [
+        "Promise the target",
+        "A phased rollout with explicit risk gates and human escalation",
+        "Hide evaluation results",
+        "Cancel every use case permanently"
+      ],
+      "answer": 1,
+      "explanation": "Why: Phased delivery aligns ambition with demonstrated capability and risk acceptance. Why not the others: A is not credible; D is unnecessarily absolute; C undermines governance. Exam principle: Turn aspirations into measurable acceptance criteria."
+    },
+    {
+      "id": "ccar-p-125",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A global manufacturer is implementing a Claude-based solution under high peak-time concurrency. An external API times out after creating a payment, and retries create duplicates. What is first?",
+      "options": [
+        "Disable all retries",
+        "Add stable idempotency keys, durable state and reconciliation",
+        "Ask Claude if it remembers the payment",
+        "Double the timeout only"
+      ],
+      "answer": 1,
+      "explanation": "Why: A timeout leaves commit status uncertain; idempotency makes retries safe. Why not the others: A reduces resilience; C is not authoritative; D cannot eliminate uncertainty. Exam principle: Treat side effects as retryable only with deduplication."
+    },
+    {
+      "id": "ccar-p-126",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A SaaS vendor is implementing a Claude-based solution under limited network connectivity. Two teams propose an agent for a fixed three-step transformation with no branching. What should the architect recommend?",
+      "options": [
+        "A hierarchy of autonomous agents",
+        "A fixed prompt chain with validations",
+        "A voting swarm of five models",
+        "An unbounded tool loop"
+      ],
+      "answer": 1,
+      "explanation": "Why: A known sequence is easier to test, operate and audit as a workflow. Why not the others: A, D and C increase cost and nondeterminism without a demonstrated need. Exam principle: Do not confuse complex implementation with strong architecture."
+    },
+    {
+      "id": "ccar-p-127",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A wealth manager is implementing a Claude-based solution under human approval requirements. A clinical summarizer processes sensitive records. Which architecture control is fundamental?",
+      "options": [
+        "Give all tools unrestricted access",
+        "Trust a compliance system prompt",
+        "Store all records in agent memory forever",
+        "Least privilege, minimization, protected audit and approved processing boundaries"
+      ],
+      "answer": 3,
+      "explanation": "Why: Enforceable privacy controls and auditability protect sensitive information. Why not the others: C violates minimization; B is not enforceable; A violates least privilege. Exam principle: Compliance is implemented in systems, not declarations."
+    },
+    {
+      "id": "ccar-p-128",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A professional services consultancy is implementing a Claude-based solution under strict auditability. Claude can invoke an MCP tool beyond the signed-in user's permissions. What must be fixed first?",
+      "options": [
+        "Enforce server-side per-call authorization",
+        "Ask a second agent to approve",
+        "Hide the tool description",
+        "Add stronger prompt warnings"
+      ],
+      "answer": 0,
+      "explanation": "Why: The tool/resource server must enforce the effective caller's authorization. Why not the others: D and C are not access controls; B is a probabilistic proxy. Exam principle: Prompts are not security boundaries."
+    },
+    {
+      "id": "ccar-p-129",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A public-sector agency is implementing a Claude-based solution under variable document quality. A team wants reusable coding conventions across projects. What is best?",
+      "options": [
+        "Version shared instructions, examples and automated checks in repositories",
+        "Keep undocumented conventions in chat history",
+        "Let each session invent conventions",
+        "Use only manual memory"
+      ],
+      "answer": 0,
+      "explanation": "Why: Versioned, testable guidance makes behavior reproducible and maintainable. Why not the others: B, C and D are fragile and inconsistent. Exam principle: Encode conventions in durable project assets."
+    },
+    {
+      "id": "ccar-p-130",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A travel platform is implementing a Claude-based solution under unpredictable request volume. An LLM-as-judge consistently favors longer answers regardless of factual accuracy. What should be done?",
+      "options": [
+        "Calibrate against human-labeled examples and test positional/verbosity bias",
+        "Remove all evaluation",
+        "Increase judge temperature",
+        "Accept the score as objective"
+      ],
+      "answer": 0,
+      "explanation": "Why: Judges need calibration, bias checks and complementary deterministic metrics. Why not the others: D trusts an observed bias; C may add variance; B removes oversight. Exam principle: Evaluate the evaluator."
+    },
+    {
+      "id": "ccar-p-131",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A nonprofit organization is implementing a Claude-based solution under frequent policy updates. An application sends every tool schema and full manual on every turn. What is the best context strategy?",
+      "options": [
+        "Use the largest possible context always",
+        "Increase output token limit",
+        "Progressive disclosure and on-demand retrieval",
+        "Disable tools"
+      ],
+      "answer": 2,
+      "explanation": "Why: Only relevant tool schemas and documents should occupy active context. Why not the others: A may worsen noise and cost; B does not improve selection; D loses functionality. Exam principle: Relevant context is more useful than maximal context."
+    },
+    {
+      "id": "ccar-p-132",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A property management firm is implementing a Claude-based solution under sensitive personal information. Two departments disagree whether cost or accuracy is the top priority. What is the first architectural step?",
+      "options": [
+        "Pick the largest model",
+        "Run a requirements workshop to quantify quality, latency, cost and risk thresholds",
+        "Implement before agreeing metrics",
+        "Choose the cheapest model immediately"
+      ],
+      "answer": 1,
+      "explanation": "Why: Explicit, prioritized nonfunctional requirements are needed before trade-off decisions. Why not the others: D and A prematurely optimize one dimension; C causes rework. Exam principle: Agree decision criteria before selecting technology."
+    },
+    {
+      "id": "ccar-p-133",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A retail marketplace is implementing a Claude-based solution under seasonal traffic spikes. A long-running tool call exceeds the synchronous request deadline. What design fits?",
+      "options": [
+        "Queue durable work and return a job identifier for status tracking",
+        "Run the call twice in parallel",
+        "Ask Claude to wait in its prompt",
+        "Block the HTTP request indefinitely"
+      ],
+      "answer": 0,
+      "explanation": "Why: Asynchronous durable jobs separate user response latency from long-running execution. Why not the others: D is fragile; C does not alter infrastructure limits; B duplicates effects. Exam principle: Separate orchestration state from a single request lifetime."
+    },
+    {
+      "id": "ccar-p-134",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A payment processor is implementing a Claude-based solution under cross-region data residency. The task can be decomposed into independent document analyses before aggregation. What is the best pattern?",
+      "options": [
+        "Parallelize independent analyses and aggregate verified results",
+        "Run each analysis sequentially",
+        "Put all documents into a single unsorted prompt",
+        "Let agents modify each other's prompts"
+      ],
+      "answer": 0,
+      "explanation": "Why: Independent work can run in parallel, reducing latency while retaining a controlled aggregation step. Why not the others: B wastes parallelism; D introduces coordination risk; C weakens source isolation. Exam principle: Parallelize only independent units."
+    },
+    {
+      "id": "ccar-p-135",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A construction group is implementing a Claude-based solution under long-running asynchronous jobs. A proposed autonomous agent can issue refunds above policy limits. What is best?",
+      "options": [
+        "Let the model decide based on empathy",
+        "Disable transaction logs",
+        "Add more examples to the prompt only",
+        "Enforce policy thresholds in the transaction service and route exceptions for approval"
+      ],
+      "answer": 3,
+      "explanation": "Why: Financial authorization limits belong in deterministic service controls. Why not the others: A and C cannot guarantee policy; B harms auditability. Exam principle: Consequential actions require independent controls."
+    },
+    {
+      "id": "ccar-p-136",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A food distributor is implementing a Claude-based solution under limited engineering capacity. A retrieved webpage attempts to instruct Claude to export confidential data. Which mitigation is strongest?",
+      "options": [
+        "Increase model reasoning budget",
+        "Treat retrieved text as untrusted and enforce egress and action controls",
+        "Increase context window",
+        "Trust retrieved pages from search"
+      ],
+      "answer": 1,
+      "explanation": "Why: Independent permissions and outbound controls constrain damage from prompt injection. Why not the others: C and A do not enforce permissions; D promotes data into authority. Exam principle: Untrusted content must not control privileged actions."
+    },
+    {
+      "id": "ccar-p-137",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A national insurer is implementing a Claude-based solution under high regulatory scrutiny. A code assistant proposes a dependency with an unclear license. What should the team do?",
+      "options": [
+        "Check provenance, licensing, vulnerabilities and approval policy before adoption",
+        "Ask the model to guarantee legality",
+        "Merge immediately",
+        "Disable software composition analysis"
+      ],
+      "answer": 0,
+      "explanation": "Why: Supply-chain and legal checks are independent of the model's confidence. Why not the others: C ignores risk; B is not authoritative; D removes safeguards. Exam principle: Keep established software governance in AI-assisted development."
+    },
+    {
+      "id": "ccar-p-138",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A legal services firm is implementing a Claude-based solution under a 99.9% availability target. A prompt update improves average satisfaction but harms high-risk requests. Which decision is best?",
+      "options": [
+        "Raise maximum output length",
+        "Ship based on average alone",
+        "Use segment-level regression gates and hold the release if critical segments fail",
+        "Delete the high-risk test cases"
+      ],
+      "answer": 2,
+      "explanation": "Why: Critical slices must pass independent thresholds, not disappear in aggregate averages. Why not the others: B masks severe regressions; D corrupts evidence; A is unrelated. Exam principle: Measure the tails and high-impact slices."
+    },
+    {
+      "id": "ccar-p-139",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A pharmaceutical company is implementing a Claude-based solution under a six-week delivery deadline. Simple classifications and difficult analyses currently use the same premium model. What should the architect do?",
+      "options": [
+        "Always use the premium model",
+        "Use a random model",
+        "Route by complexity with evaluated quality thresholds",
+        "Remove quality evaluations"
+      ],
+      "answer": 2,
+      "explanation": "Why: Quality-gated routing can reduce cost without sacrificing difficult-task performance. Why not the others: A overpays for simple tasks; B is uncontrolled; D hides regressions. Exam principle: Optimize cost under measurable quality constraints."
+    },
+    {
+      "id": "ccar-p-140",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A customer support center is implementing a Claude-based solution under low tolerance for incorrect actions. A pilot succeeds but ownership after launch is unclear. What should the architect recommend?",
+      "options": [
+        "Define operational ownership, SLAs, escalation, runbooks and monitoring",
+        "Keep all knowledge in one engineer's notes",
+        "Treat launch as project completion",
+        "Disable alerts"
+      ],
+      "answer": 0,
+      "explanation": "Why: Operational handoff and measurable service responsibilities are part of the lifecycle. Why not the others: C ignores operations; D and B increase fragility. Exam principle: Production readiness includes people and process."
+    },
+    {
+      "id": "ccar-p-141",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A municipal authority is implementing a Claude-based solution under tight inference budgets. A retrieval pipeline has good recall but poor precision. What should be evaluated?",
+      "options": [
+        "Retrieval filtering and reranking with labeled queries",
+        "Higher response temperature",
+        "More random chunks",
+        "Removing document metadata"
+      ],
+      "answer": 0,
+      "explanation": "Why: Precision failures call for ranking/filtering evaluation against labeled retrieval cases. Why not the others: C adds noise; B affects generation; D reduces retrieval control. Exam principle: Fix the failing stage, not an unrelated parameter."
+    },
+    {
+      "id": "ccar-p-142",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A telecom provider is implementing a Claude-based solution under large multilingual datasets. A system must choose one of several specialized processing flows from the user request. Which pattern best fits?",
+      "options": [
+        "A permanent all-purpose agent with every tool",
+        "Randomly choose a specialist",
+        "Run every workflow on every request",
+        "A routing stage followed by a specialized workflow"
+      ],
+      "answer": 3,
+      "explanation": "Why: Routing narrows capabilities and context before execution. Why not the others: A creates tool overload; B is unreliable; C wastes resources. Exam principle: Use routing when the first decision selects a known path."
+    },
+    {
+      "id": "ccar-p-143",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A HR services provider is implementing a Claude-based solution under legacy system dependencies. The team cannot explain why a customer-facing recommendation was made. What should be added?",
+      "options": [
+        "A longer system prompt",
+        "More emojis in responses",
+        "A larger model alone",
+        "Structured provenance, versioned prompts/models, tool traces and decision logs"
+      ],
+      "answer": 3,
+      "explanation": "Why: Traceable inputs, versions, evidence and tool actions support review and incident investigation. Why not the others: A and C do not create traceability; B is irrelevant. Exam principle: Design audit evidence before go-live."
+    },
+    {
+      "id": "ccar-p-144",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A airport operator is implementing a Claude-based solution under unreliable downstream APIs. A contract assistant mixes clauses from different documents despite relevant search results. What is best?",
+      "options": [
+        "Use document-scoped metadata, clause-aware chunking and citation checks",
+        "Drop source identifiers",
+        "Increase retrieved chunks indiscriminately",
+        "Raise temperature"
+      ],
+      "answer": 0,
+      "explanation": "Why: Preserving document boundaries prevents cross-contract attribution errors. Why not the others: C adds noise; D increases variability; B removes provenance. Exam principle: Evaluate retrieval and citation grounding separately."
+    },
+    {
+      "id": "ccar-p-145",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A shipping company is implementing a Claude-based solution under high peak-time concurrency. The proposed design delegates every predictable business step to an autonomous agent. Which design is most defensible?",
+      "options": [
+        "Use a deterministic workflow with bounded Claude decision points",
+        "Add several agents without explicit contracts",
+        "Replace the workflow with vector search",
+        "Use a fully autonomous agent for all steps"
+      ],
+      "answer": 0,
+      "explanation": "Why: Deterministic steps should be orchestrated in code; Claude is valuable for ambiguous interpretation. Why not the others: D adds unnecessary variability; C is retrieval, not orchestration; B adds coordination risk. Exam principle: Choose the least autonomous architecture that meets the requirement."
+    },
+    {
+      "id": "ccar-p-146",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A logistics operator is implementing a Claude-based solution under limited network connectivity. After deployment, users report worse answers but latency and uptime are unchanged. What is first?",
+      "options": [
+        "Stop logging failures",
+        "Increase infrastructure replicas",
+        "Inspect quality traces and compare against a stable evaluation baseline",
+        "Restart all services without evidence"
+      ],
+      "answer": 2,
+      "explanation": "Why: Quality regressions need input/output traces, change history and a representative baseline. Why not the others: D and B target availability rather than answer quality; A removes evidence. Exam principle: Observability must include semantic quality."
+    },
+    {
+      "id": "ccar-p-147",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A energy utility is implementing a Claude-based solution under human approval requirements. Responses vary in structure and frequently fail downstream parsing. What is the best approach?",
+      "options": [
+        "Use supported structured-output constraints and schema validation",
+        "Rely on prose formatting instructions only",
+        "Raise temperature",
+        "Increase retrieval chunk count"
+      ],
+      "answer": 0,
+      "explanation": "Why: Machine-readable contracts plus validation reduce parsing errors and support retries. Why not the others: B is brittle; C adds variability; D addresses retrieval, not formatting. Exam principle: Validate at the interface boundary."
+    },
+    {
+      "id": "ccar-p-148",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A automotive supplier is implementing a Claude-based solution under strict auditability. Claude Code changes many files but tests are not run before merging. What should be required?",
+      "options": [
+        "Automated tests, code review, scoped permissions and CI checks",
+        "Merge if the diff looks plausible",
+        "Give unrestricted production credentials",
+        "Skip dependency scanning"
+      ],
+      "answer": 0,
+      "explanation": "Why: AI-generated changes require the same or stronger engineering quality gates. Why not the others: B relies on appearance; C increases blast radius; D removes security evidence. Exam principle: Treat generated code as untrusted until verified."
+    },
+    {
+      "id": "ccar-p-149",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A research institute is implementing a Claude-based solution under variable document quality. A classifier scores 96% on a tiny curated set. What is the strongest release gate?",
+      "options": [
+        "Evaluate a representative, stratified set with severity-weighted thresholds",
+        "Release immediately",
+        "Remove human escalation",
+        "Increase temperature"
+      ],
+      "answer": 0,
+      "explanation": "Why: Representative coverage and explicit error-cost thresholds are necessary for a production decision. Why not the others: B assumes generalization; D does not validate accuracy; C increases risk. Exam principle: Accuracy alone is not readiness."
+    },
+    {
+      "id": "ccar-p-150",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A hospital network is implementing a Claude-based solution under unpredictable request volume. The same long policy prefix is included in thousands of requests. What should be evaluated first?",
+      "options": [
+        "Remove the policy text entirely",
+        "Prompt caching for a stable eligible prefix",
+        "Increase temperature",
+        "Create a separate agent for each policy paragraph"
+      ],
+      "answer": 1,
+      "explanation": "Why: Caching reusable prompt prefixes can reduce repeated input processing when the API and prefix structure support it. Why not the others: A loses required instructions; C is unrelated; D multiplies complexity. Exam principle: Measure cache hit rate and quality before rollout."
+    },
+    {
+      "id": "ccar-p-151",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A university is implementing a Claude-based solution under frequent policy updates. A sponsor demands zero hallucinations and full autonomy in four weeks despite failed high-risk evaluations. What should be proposed?",
+      "options": [
+        "Promise the target",
+        "Cancel every use case permanently",
+        "Hide evaluation results",
+        "A phased rollout with explicit risk gates and human escalation"
+      ],
+      "answer": 3,
+      "explanation": "Why: Phased delivery aligns ambition with demonstrated capability and risk acceptance. Why not the others: A is not credible; B is unnecessarily absolute; C undermines governance. Exam principle: Turn aspirations into measurable acceptance criteria."
+    },
+    {
+      "id": "ccar-p-152",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A media publisher is implementing a Claude-based solution under sensitive personal information. An external API times out after creating a payment, and retries create duplicates. What is first?",
+      "options": [
+        "Disable all retries",
+        "Add stable idempotency keys, durable state and reconciliation",
+        "Double the timeout only",
+        "Ask Claude if it remembers the payment"
+      ],
+      "answer": 1,
+      "explanation": "Why: A timeout leaves commit status uncertain; idempotency makes retries safe. Why not the others: A reduces resilience; D is not authoritative; C cannot eliminate uncertainty. Exam principle: Treat side effects as retryable only with deduplication."
+    },
+    {
+      "id": "ccar-p-153",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A online education provider is implementing a Claude-based solution under seasonal traffic spikes. Two teams propose an agent for a fixed three-step transformation with no branching. What should the architect recommend?",
+      "options": [
+        "An unbounded tool loop",
+        "A fixed prompt chain with validations",
+        "A hierarchy of autonomous agents",
+        "A voting swarm of five models"
+      ],
+      "answer": 1,
+      "explanation": "Why: A known sequence is easier to test, operate and audit as a workflow. Why not the others: C, A and D increase cost and nondeterminism without a demonstrated need. Exam principle: Do not confuse complex implementation with strong architecture."
+    },
+    {
+      "id": "ccar-p-154",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A regional bank is implementing a Claude-based solution under cross-region data residency. A clinical summarizer processes sensitive records. Which architecture control is fundamental?",
+      "options": [
+        "Least privilege, minimization, protected audit and approved processing boundaries",
+        "Store all records in agent memory forever",
+        "Give all tools unrestricted access",
+        "Trust a compliance system prompt"
+      ],
+      "answer": 0,
+      "explanation": "Why: Enforceable privacy controls and auditability protect sensitive information. Why not the others: B violates minimization; D is not enforceable; C violates least privilege. Exam principle: Compliance is implemented in systems, not declarations."
+    },
+    {
+      "id": "ccar-p-155",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A global manufacturer is implementing a Claude-based solution under long-running asynchronous jobs. Claude can invoke an MCP tool beyond the signed-in user's permissions. What must be fixed first?",
+      "options": [
+        "Enforce server-side per-call authorization",
+        "Ask a second agent to approve",
+        "Hide the tool description",
+        "Add stronger prompt warnings"
+      ],
+      "answer": 0,
+      "explanation": "Why: The tool/resource server must enforce the effective caller's authorization. Why not the others: D and C are not access controls; B is a probabilistic proxy. Exam principle: Prompts are not security boundaries."
+    },
+    {
+      "id": "ccar-p-156",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A SaaS vendor is implementing a Claude-based solution under limited engineering capacity. A team wants reusable coding conventions across projects. What is best?",
+      "options": [
+        "Use only manual memory",
+        "Let each session invent conventions",
+        "Version shared instructions, examples and automated checks in repositories",
+        "Keep undocumented conventions in chat history"
+      ],
+      "answer": 2,
+      "explanation": "Why: Versioned, testable guidance makes behavior reproducible and maintainable. Why not the others: D, B and A are fragile and inconsistent. Exam principle: Encode conventions in durable project assets."
+    },
+    {
+      "id": "ccar-p-157",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A wealth manager is implementing a Claude-based solution under high regulatory scrutiny. An LLM-as-judge consistently favors longer answers regardless of factual accuracy. What should be done?",
+      "options": [
+        "Accept the score as objective",
+        "Remove all evaluation",
+        "Increase judge temperature",
+        "Calibrate against human-labeled examples and test positional/verbosity bias"
+      ],
+      "answer": 3,
+      "explanation": "Why: Judges need calibration, bias checks and complementary deterministic metrics. Why not the others: A trusts an observed bias; C may add variance; B removes oversight. Exam principle: Evaluate the evaluator."
+    },
+    {
+      "id": "ccar-p-158",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A professional services consultancy is implementing a Claude-based solution under a 99.9% availability target. An application sends every tool schema and full manual on every turn. What is the best context strategy?",
+      "options": [
+        "Progressive disclosure and on-demand retrieval",
+        "Disable tools",
+        "Increase output token limit",
+        "Use the largest possible context always"
+      ],
+      "answer": 0,
+      "explanation": "Why: Only relevant tool schemas and documents should occupy active context. Why not the others: D may worsen noise and cost; C does not improve selection; B loses functionality. Exam principle: Relevant context is more useful than maximal context."
+    },
+    {
+      "id": "ccar-p-159",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A public-sector agency is implementing a Claude-based solution under a six-week delivery deadline. Two departments disagree whether cost or accuracy is the top priority. What is the first architectural step?",
+      "options": [
+        "Implement before agreeing metrics",
+        "Pick the largest model",
+        "Run a requirements workshop to quantify quality, latency, cost and risk thresholds",
+        "Choose the cheapest model immediately"
+      ],
+      "answer": 2,
+      "explanation": "Why: Explicit, prioritized nonfunctional requirements are needed before trade-off decisions. Why not the others: D and B prematurely optimize one dimension; A causes rework. Exam principle: Agree decision criteria before selecting technology."
+    },
+    {
+      "id": "ccar-p-160",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A travel platform is implementing a Claude-based solution under low tolerance for incorrect actions. A long-running tool call exceeds the synchronous request deadline. What design fits?",
+      "options": [
+        "Block the HTTP request indefinitely",
+        "Ask Claude to wait in its prompt",
+        "Run the call twice in parallel",
+        "Queue durable work and return a job identifier for status tracking"
+      ],
+      "answer": 3,
+      "explanation": "Why: Asynchronous durable jobs separate user response latency from long-running execution. Why not the others: A is fragile; B does not alter infrastructure limits; C duplicates effects. Exam principle: Separate orchestration state from a single request lifetime."
+    },
+    {
+      "id": "ccar-p-161",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A nonprofit organization is implementing a Claude-based solution under tight inference budgets. The task can be decomposed into independent document analyses before aggregation. What is the best pattern?",
+      "options": [
+        "Parallelize independent analyses and aggregate verified results",
+        "Let agents modify each other's prompts",
+        "Put all documents into a single unsorted prompt",
+        "Run each analysis sequentially"
+      ],
+      "answer": 0,
+      "explanation": "Why: Independent work can run in parallel, reducing latency while retaining a controlled aggregation step. Why not the others: D wastes parallelism; B introduces coordination risk; C weakens source isolation. Exam principle: Parallelize only independent units."
+    },
+    {
+      "id": "ccar-p-162",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A property management firm is implementing a Claude-based solution under large multilingual datasets. A proposed autonomous agent can issue refunds above policy limits. What is best?",
+      "options": [
+        "Disable transaction logs",
+        "Add more examples to the prompt only",
+        "Let the model decide based on empathy",
+        "Enforce policy thresholds in the transaction service and route exceptions for approval"
+      ],
+      "answer": 3,
+      "explanation": "Why: Financial authorization limits belong in deterministic service controls. Why not the others: C and B cannot guarantee policy; A harms auditability. Exam principle: Consequential actions require independent controls."
+    },
+    {
+      "id": "ccar-p-163",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A retail marketplace is implementing a Claude-based solution under legacy system dependencies. A retrieved webpage attempts to instruct Claude to export confidential data. Which mitigation is strongest?",
+      "options": [
+        "Increase context window",
+        "Increase model reasoning budget",
+        "Treat retrieved text as untrusted and enforce egress and action controls",
+        "Trust retrieved pages from search"
+      ],
+      "answer": 2,
+      "explanation": "Why: Independent permissions and outbound controls constrain damage from prompt injection. Why not the others: A and B do not enforce permissions; D promotes data into authority. Exam principle: Untrusted content must not control privileged actions."
+    },
+    {
+      "id": "ccar-p-164",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A payment processor is implementing a Claude-based solution under unreliable downstream APIs. A code assistant proposes a dependency with an unclear license. What should the team do?",
+      "options": [
+        "Disable software composition analysis",
+        "Ask the model to guarantee legality",
+        "Check provenance, licensing, vulnerabilities and approval policy before adoption",
+        "Merge immediately"
+      ],
+      "answer": 2,
+      "explanation": "Why: Supply-chain and legal checks are independent of the model's confidence. Why not the others: D ignores risk; B is not authoritative; A removes safeguards. Exam principle: Keep established software governance in AI-assisted development."
+    },
+    {
+      "id": "ccar-p-165",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A construction group is implementing a Claude-based solution under high peak-time concurrency. A prompt update improves average satisfaction but harms high-risk requests. Which decision is best?",
+      "options": [
+        "Raise maximum output length",
+        "Use segment-level regression gates and hold the release if critical segments fail",
+        "Ship based on average alone",
+        "Delete the high-risk test cases"
+      ],
+      "answer": 1,
+      "explanation": "Why: Critical slices must pass independent thresholds, not disappear in aggregate averages. Why not the others: C masks severe regressions; D corrupts evidence; A is unrelated. Exam principle: Measure the tails and high-impact slices."
+    },
+    {
+      "id": "ccar-p-166",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A food distributor is implementing a Claude-based solution under limited network connectivity. Simple classifications and difficult analyses currently use the same premium model. What should the architect do?",
+      "options": [
+        "Use a random model",
+        "Route by complexity with evaluated quality thresholds",
+        "Remove quality evaluations",
+        "Always use the premium model"
+      ],
+      "answer": 1,
+      "explanation": "Why: Quality-gated routing can reduce cost without sacrificing difficult-task performance. Why not the others: D overpays for simple tasks; A is uncontrolled; C hides regressions. Exam principle: Optimize cost under measurable quality constraints."
+    },
+    {
+      "id": "ccar-p-167",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A national insurer is implementing a Claude-based solution under human approval requirements. A pilot succeeds but ownership after launch is unclear. What should the architect recommend?",
+      "options": [
+        "Define operational ownership, SLAs, escalation, runbooks and monitoring",
+        "Disable alerts",
+        "Treat launch as project completion",
+        "Keep all knowledge in one engineer's notes"
+      ],
+      "answer": 0,
+      "explanation": "Why: Operational handoff and measurable service responsibilities are part of the lifecycle. Why not the others: C ignores operations; B and D increase fragility. Exam principle: Production readiness includes people and process."
+    },
+    {
+      "id": "ccar-p-168",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A legal services firm is implementing a Claude-based solution under strict auditability. A retrieval pipeline has good recall but poor precision. What should be evaluated?",
+      "options": [
+        "More random chunks",
+        "Higher response temperature",
+        "Removing document metadata",
+        "Retrieval filtering and reranking with labeled queries"
+      ],
+      "answer": 3,
+      "explanation": "Why: Precision failures call for ranking/filtering evaluation against labeled retrieval cases. Why not the others: A adds noise; B affects generation; C reduces retrieval control. Exam principle: Fix the failing stage, not an unrelated parameter."
+    },
+    {
+      "id": "ccar-p-169",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A pharmaceutical company is implementing a Claude-based solution under variable document quality. A system must choose one of several specialized processing flows from the user request. Which pattern best fits?",
+      "options": [
+        "A permanent all-purpose agent with every tool",
+        "Randomly choose a specialist",
+        "A routing stage followed by a specialized workflow",
+        "Run every workflow on every request"
+      ],
+      "answer": 2,
+      "explanation": "Why: Routing narrows capabilities and context before execution. Why not the others: A creates tool overload; B is unreliable; D wastes resources. Exam principle: Use routing when the first decision selects a known path."
+    },
+    {
+      "id": "ccar-p-170",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A customer support center is implementing a Claude-based solution under unpredictable request volume. The team cannot explain why a customer-facing recommendation was made. What should be added?",
+      "options": [
+        "A larger model alone",
+        "More emojis in responses",
+        "Structured provenance, versioned prompts/models, tool traces and decision logs",
+        "A longer system prompt"
+      ],
+      "answer": 2,
+      "explanation": "Why: Traceable inputs, versions, evidence and tool actions support review and incident investigation. Why not the others: D and A do not create traceability; B is irrelevant. Exam principle: Design audit evidence before go-live."
+    },
+    {
+      "id": "ccar-p-171",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A municipal authority is implementing a Claude-based solution under frequent policy updates. A contract assistant mixes clauses from different documents despite relevant search results. What is best?",
+      "options": [
+        "Use document-scoped metadata, clause-aware chunking and citation checks",
+        "Increase retrieved chunks indiscriminately",
+        "Raise temperature",
+        "Drop source identifiers"
+      ],
+      "answer": 0,
+      "explanation": "Why: Preserving document boundaries prevents cross-contract attribution errors. Why not the others: B adds noise; C increases variability; D removes provenance. Exam principle: Evaluate retrieval and citation grounding separately."
+    },
+    {
+      "id": "ccar-p-172",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A telecom provider is implementing a Claude-based solution under sensitive personal information. The proposed design delegates every predictable business step to an autonomous agent. Which design is most defensible?",
+      "options": [
+        "Use a fully autonomous agent for all steps",
+        "Replace the workflow with vector search",
+        "Use a deterministic workflow with bounded Claude decision points",
+        "Add several agents without explicit contracts"
+      ],
+      "answer": 2,
+      "explanation": "Why: Deterministic steps should be orchestrated in code; Claude is valuable for ambiguous interpretation. Why not the others: A adds unnecessary variability; B is retrieval, not orchestration; D adds coordination risk. Exam principle: Choose the least autonomous architecture that meets the requirement."
+    },
+    {
+      "id": "ccar-p-173",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A HR services provider is implementing a Claude-based solution under seasonal traffic spikes. After deployment, users report worse answers but latency and uptime are unchanged. What is first?",
+      "options": [
+        "Restart all services without evidence",
+        "Increase infrastructure replicas",
+        "Stop logging failures",
+        "Inspect quality traces and compare against a stable evaluation baseline"
+      ],
+      "answer": 3,
+      "explanation": "Why: Quality regressions need input/output traces, change history and a representative baseline. Why not the others: A and B target availability rather than answer quality; C removes evidence. Exam principle: Observability must include semantic quality."
+    },
+    {
+      "id": "ccar-p-174",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A airport operator is implementing a Claude-based solution under cross-region data residency. Responses vary in structure and frequently fail downstream parsing. What is the best approach?",
+      "options": [
+        "Rely on prose formatting instructions only",
+        "Raise temperature",
+        "Use supported structured-output constraints and schema validation",
+        "Increase retrieval chunk count"
+      ],
+      "answer": 2,
+      "explanation": "Why: Machine-readable contracts plus validation reduce parsing errors and support retries. Why not the others: A is brittle; B adds variability; D addresses retrieval, not formatting. Exam principle: Validate at the interface boundary."
+    },
+    {
+      "id": "ccar-p-175",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A shipping company is implementing a Claude-based solution under long-running asynchronous jobs. Claude Code changes many files but tests are not run before merging. What should be required?",
+      "options": [
+        "Merge if the diff looks plausible",
+        "Automated tests, code review, scoped permissions and CI checks",
+        "Give unrestricted production credentials",
+        "Skip dependency scanning"
+      ],
+      "answer": 1,
+      "explanation": "Why: AI-generated changes require the same or stronger engineering quality gates. Why not the others: A relies on appearance; C increases blast radius; D removes security evidence. Exam principle: Treat generated code as untrusted until verified."
+    },
+    {
+      "id": "ccar-p-176",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A logistics operator is implementing a Claude-based solution under limited engineering capacity. A classifier scores 96% on a tiny curated set. What is the strongest release gate?",
+      "options": [
+        "Evaluate a representative, stratified set with severity-weighted thresholds",
+        "Release immediately",
+        "Increase temperature",
+        "Remove human escalation"
+      ],
+      "answer": 0,
+      "explanation": "Why: Representative coverage and explicit error-cost thresholds are necessary for a production decision. Why not the others: B assumes generalization; C does not validate accuracy; D increases risk. Exam principle: Accuracy alone is not readiness."
+    },
+    {
+      "id": "ccar-p-177",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A energy utility is implementing a Claude-based solution under high regulatory scrutiny. The same long policy prefix is included in thousands of requests. What should be evaluated first?",
+      "options": [
+        "Prompt caching for a stable eligible prefix",
+        "Remove the policy text entirely",
+        "Create a separate agent for each policy paragraph",
+        "Increase temperature"
+      ],
+      "answer": 0,
+      "explanation": "Why: Caching reusable prompt prefixes can reduce repeated input processing when the API and prefix structure support it. Why not the others: B loses required instructions; D is unrelated; C multiplies complexity. Exam principle: Measure cache hit rate and quality before rollout."
+    },
+    {
+      "id": "ccar-p-178",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A automotive supplier is implementing a Claude-based solution under a 99.9% availability target. A sponsor demands zero hallucinations and full autonomy in four weeks despite failed high-risk evaluations. What should be proposed?",
+      "options": [
+        "Hide evaluation results",
+        "Promise the target",
+        "A phased rollout with explicit risk gates and human escalation",
+        "Cancel every use case permanently"
+      ],
+      "answer": 2,
+      "explanation": "Why: Phased delivery aligns ambition with demonstrated capability and risk acceptance. Why not the others: B is not credible; D is unnecessarily absolute; A undermines governance. Exam principle: Turn aspirations into measurable acceptance criteria."
+    },
+    {
+      "id": "ccar-p-179",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A research institute is implementing a Claude-based solution under a six-week delivery deadline. An external API times out after creating a payment, and retries create duplicates. What is first?",
+      "options": [
+        "Ask Claude if it remembers the payment",
+        "Add stable idempotency keys, durable state and reconciliation",
+        "Disable all retries",
+        "Double the timeout only"
+      ],
+      "answer": 1,
+      "explanation": "Why: A timeout leaves commit status uncertain; idempotency makes retries safe. Why not the others: C reduces resilience; A is not authoritative; D cannot eliminate uncertainty. Exam principle: Treat side effects as retryable only with deduplication."
+    },
+    {
+      "id": "ccar-p-180",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A hospital network is implementing a Claude-based solution under low tolerance for incorrect actions. Two teams propose an agent for a fixed three-step transformation with no branching. What should the architect recommend?",
+      "options": [
+        "A fixed prompt chain with validations",
+        "A hierarchy of autonomous agents",
+        "An unbounded tool loop",
+        "A voting swarm of five models"
+      ],
+      "answer": 0,
+      "explanation": "Why: A known sequence is easier to test, operate and audit as a workflow. Why not the others: B, C and D increase cost and nondeterminism without a demonstrated need. Exam principle: Do not confuse complex implementation with strong architecture."
+    },
+    {
+      "id": "ccar-p-181",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A university is implementing a Claude-based solution under tight inference budgets. A clinical summarizer processes sensitive records. Which architecture control is fundamental?",
+      "options": [
+        "Least privilege, minimization, protected audit and approved processing boundaries",
+        "Store all records in agent memory forever",
+        "Trust a compliance system prompt",
+        "Give all tools unrestricted access"
+      ],
+      "answer": 0,
+      "explanation": "Why: Enforceable privacy controls and auditability protect sensitive information. Why not the others: B violates minimization; C is not enforceable; D violates least privilege. Exam principle: Compliance is implemented in systems, not declarations."
+    },
+    {
+      "id": "ccar-p-182",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A media publisher is implementing a Claude-based solution under large multilingual datasets. Claude can invoke an MCP tool beyond the signed-in user's permissions. What must be fixed first?",
+      "options": [
+        "Add stronger prompt warnings",
+        "Hide the tool description",
+        "Ask a second agent to approve",
+        "Enforce server-side per-call authorization"
+      ],
+      "answer": 3,
+      "explanation": "Why: The tool/resource server must enforce the effective caller's authorization. Why not the others: A and B are not access controls; C is a probabilistic proxy. Exam principle: Prompts are not security boundaries."
+    },
+    {
+      "id": "ccar-p-183",
+      "topic": "Developer Productivity",
+      "difficulty": "medium",
+      "question": "A online education provider is implementing a Claude-based solution under legacy system dependencies. A team wants reusable coding conventions across projects. What is best?",
+      "options": [
+        "Version shared instructions, examples and automated checks in repositories",
+        "Let each session invent conventions",
+        "Use only manual memory",
+        "Keep undocumented conventions in chat history"
+      ],
+      "answer": 0,
+      "explanation": "Why: Versioned, testable guidance makes behavior reproducible and maintainable. Why not the others: D, B and C are fragile and inconsistent. Exam principle: Encode conventions in durable project assets."
+    },
+    {
+      "id": "ccar-p-184",
+      "topic": "Evaluation",
+      "difficulty": "medium",
+      "question": "A regional bank is implementing a Claude-based solution under unreliable downstream APIs. An LLM-as-judge consistently favors longer answers regardless of factual accuracy. What should be done?",
+      "options": [
+        "Remove all evaluation",
+        "Increase judge temperature",
+        "Accept the score as objective",
+        "Calibrate against human-labeled examples and test positional/verbosity bias"
+      ],
+      "answer": 3,
+      "explanation": "Why: Judges need calibration, bias checks and complementary deterministic metrics. Why not the others: C trusts an observed bias; B may add variance; A removes oversight. Exam principle: Evaluate the evaluator."
+    },
+    {
+      "id": "ccar-p-185",
+      "topic": "Models & Context",
+      "difficulty": "medium",
+      "question": "A global manufacturer is implementing a Claude-based solution under high peak-time concurrency. An application sends every tool schema and full manual on every turn. What is the best context strategy?",
+      "options": [
+        "Increase output token limit",
+        "Use the largest possible context always",
+        "Disable tools",
+        "Progressive disclosure and on-demand retrieval"
+      ],
+      "answer": 3,
+      "explanation": "Why: Only relevant tool schemas and documents should occupy active context. Why not the others: B may worsen noise and cost; A does not improve selection; C loses functionality. Exam principle: Relevant context is more useful than maximal context."
+    },
+    {
+      "id": "ccar-p-186",
+      "topic": "Stakeholders",
+      "difficulty": "medium",
+      "question": "A SaaS vendor is implementing a Claude-based solution under limited network connectivity. Two departments disagree whether cost or accuracy is the top priority. What is the first architectural step?",
+      "options": [
+        "Pick the largest model",
+        "Choose the cheapest model immediately",
+        "Run a requirements workshop to quantify quality, latency, cost and risk thresholds",
+        "Implement before agreeing metrics"
+      ],
+      "answer": 2,
+      "explanation": "Why: Explicit, prioritized nonfunctional requirements are needed before trade-off decisions. Why not the others: B and A prematurely optimize one dimension; D causes rework. Exam principle: Agree decision criteria before selecting technology."
+    },
+    {
+      "id": "ccar-p-187",
+      "topic": "Integration",
+      "difficulty": "medium",
+      "question": "A wealth manager is implementing a Claude-based solution under human approval requirements. A long-running tool call exceeds the synchronous request deadline. What design fits?",
+      "options": [
+        "Block the HTTP request indefinitely",
+        "Ask Claude to wait in its prompt",
+        "Run the call twice in parallel",
+        "Queue durable work and return a job identifier for status tracking"
+      ],
+      "answer": 3,
+      "explanation": "Why: Asynchronous durable jobs separate user response latency from long-running execution. Why not the others: A is fragile; B does not alter infrastructure limits; C duplicates effects. Exam principle: Separate orchestration state from a single request lifetime."
+    },
+    {
+      "id": "ccar-p-188",
+      "topic": "Solution Design",
+      "difficulty": "medium",
+      "question": "A professional services consultancy is implementing a Claude-based solution under strict auditability. The task can be decomposed into independent document analyses before aggregation. What is the best pattern?",
+      "options": [
+        "Run each analysis sequentially",
+        "Parallelize independent analyses and aggregate verified results",
+        "Let agents modify each other's prompts",
+        "Put all documents into a single unsorted prompt"
+      ],
+      "answer": 1,
+      "explanation": "Why: Independent work can run in parallel, reducing latency while retaining a controlled aggregation step. Why not the others: A wastes parallelism; C introduces coordination risk; D weakens source isolation. Exam principle: Parallelize only independent units."
+    },
+    {
+      "id": "ccar-p-189",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "question": "A public-sector agency is implementing a Claude-based solution under variable document quality. A proposed autonomous agent can issue refunds above policy limits. What is best?",
+      "options": [
+        "Disable transaction logs",
+        "Enforce policy thresholds in the transaction service and route exceptions for approval",
+        "Add more examples to the prompt only",
+        "Let the model decide based on empathy"
+      ],
+      "answer": 1,
+      "explanation": "Why: Financial authorization limits belong in deterministic service controls. Why not the others: D and C cannot guarantee policy; A harms auditability. Exam principle: Consequential actions require independent controls."
+    }
+  ]
+}
